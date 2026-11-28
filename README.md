@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1795887516" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1795909514" alt="Famous quote" width="100%">
 </p>
 
-> The path is difficult to ensure worthiness. The lazy look elsewhere, The persevering find riches.
+> Try not to become a man of success, but rather try to become a man of value.
 >
-> Ming-Dao Deng
+> Albert Einstein
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://github.com/p-e-w/heretic/issues/601">Farewell</a></h3>
-      <p>From github.com. 795 points on Hacker News, 332 comments. Posted by nolist_policy.</p>
+      <h3><a href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks">Audible removes download option for purchased audiobooks</a></h3>
+      <p>From consumerrights.wiki. 991 points on Hacker News, 405 comments. Posted by DeepLogin.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +449,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer">Credit card skimming scripts using WebRTC found on popular shopping sites</a></h3>
-      <p>From infohawk.com. 585 points on Hacker News, 323 comments. Posted by scanr.</p>
+      <h3><a href="https://github.com/p-e-w/heretic/issues/601">Farewell</a></h3>
+      <p>From github.com. 988 points on Hacker News, 400 comments. Posted by nolist_policy.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://research.google/blog/supercharging-transformer-residual-connections/">Google's DeepCrossAttention achieves comparable model quality up to 3x faster</a></h3>
-      <p>From research.google. 535 points on Hacker News, 184 comments. Posted by ComputedCamp995.</p>
+      <h3><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">Does Task Framing Change How Claude Code Works? A Preliminary Study</a></h3>
+      <p>From xinyadu.github.io. 885 points on Hacker News, 331 comments. Posted by abedelez.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 28 Nov 2026, 17:38 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 28 Nov 2026, 23:45 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
