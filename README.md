@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1795938064" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1795975082" alt="Famous quote" width="100%">
 </p>
 
-> No tree, it is said, can grow to heaven unless its roots reach down to hell.
+> Everybody's life is either rewarding or an example.
 >
-> Carl Jung
+> Tony Robbins
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks">Audible removes download option for purchased audiobooks</a></h3>
-      <p>From consumerrights.wiki. 1291 points on Hacker News, 479 comments. Posted by DeepLogin.</p>
+      <h3><a href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing">Gmail "Send as" ends January 2027</a></h3>
+      <p>From emailfa.st. 550 points on Hacker News, 293 comments. Posted by tombakerbuilds.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +449,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">Does Task Framing Change How Claude Code Works? A Preliminary Study</a></h3>
-      <p>From xinyadu.github.io. 961 points on Hacker News, 375 comments. Posted by abedelez.</p>
+      <h3><a href="https://tinysfo.com/">Show HN: I made a tiny live replica of SFO</a></h3>
+      <p>Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063">Silently degrading the model's capabilities is sabotage</a></h3>
-      <p>From twitter.com. 794 points on Hacker News, 321 comments. Posted by tosh.</p>
+      <h3><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">Google Antigravity ACP using "custom-agent" consumes 4x quota per token</a></h3>
+      <p>From github.com. 470 points on Hacker News, 228 comments. Posted by bloopernova.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 29 Nov 2026, 07:41 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 29 Nov 2026, 17:58 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
