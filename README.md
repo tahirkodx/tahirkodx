@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1795998426" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796047094" alt="Famous quote" width="100%">
 </p>
 
-> Those who dream by day are cognizant of many things which escape those who dream only by night.
+> Turn the pain into power.
 >
-> Vincent van Gogh
+> Unknown
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -438,7 +438,19 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/">Why I can't sell you a €1 email inbox</a></h3>
-      <p>From jannis.io. 623 points on Hacker News, 301 comments. Posted by amaccuish.</p>
+      <p>From jannis.io. 913 points on Hacker News, 427 comments. Posted by amaccuish.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c6174w90yr4eo">Three questions facing Nvidia's Jensen Huang as he appears before Congress</a></h3>
+      <p>The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://bannedfromgoogle.com/">Banned from Google?</a></h3>
+      <p>From bannedfromgoogle.com. 727 points on Hacker News, 338 comments. Posted by ondas.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">Google Antigravity ACP using "custom-agent" consumes 4x quota per token</a></h3>
-      <p>From github.com. 585 points on Hacker News, 291 comments. Posted by bloopernova.</p>
+      <h3><a href="https://twitter.com/AndrewCurran_/status/2127127873802911864">Anthropic has made a major breakthrough in theoretical cryptanalysis</a></h3>
+      <p>From twitter.com. 524 points on Hacker News, 453 comments. Posted by bifftastic.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -458,21 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/">Your family should have a shared two-factor authentication code</a></h3>
-      <p>From shkspr.mobi. 337 points on Hacker News, 117 comments. Posted by robin_reala.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo">How gamers are using AI and leaked files to clone Grand Theft Auto 6</a></h3>
-      <p>With an official PC version potentially still months away, fans are getting impatient.</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 30 Nov 2026, 00:27 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 30 Nov 2026, 13:58 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
