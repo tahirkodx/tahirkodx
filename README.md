@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1795975082" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1795998426" alt="Famous quote" width="100%">
 </p>
 
-> Everybody's life is either rewarding or an example.
+> Those who dream by day are cognizant of many things which escape those who dream only by night.
 >
-> Tony Robbins
+> Vincent van Gogh
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing">Gmail "Send as" ends January 2027</a></h3>
-      <p>From emailfa.st. 550 points on Hacker News, 293 comments. Posted by tombakerbuilds.</p>
+      <h3><a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/">Why I can't sell you a €1 email inbox</a></h3>
+      <p>From jannis.io. 623 points on Hacker News, 301 comments. Posted by amaccuish.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +449,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://tinysfo.com/">Show HN: I made a tiny live replica of SFO</a></h3>
-      <p>Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries.</p>
+      <h3><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">Google Antigravity ACP using "custom-agent" consumes 4x quota per token</a></h3>
+      <p>From github.com. 585 points on Hacker News, 291 comments. Posted by bloopernova.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">Google Antigravity ACP using "custom-agent" consumes 4x quota per token</a></h3>
-      <p>From github.com. 470 points on Hacker News, 228 comments. Posted by bloopernova.</p>
+      <h3><a href="https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/">Your family should have a shared two-factor authentication code</a></h3>
+      <p>From shkspr.mobi. 337 points on Hacker News, 117 comments. Posted by robin_reala.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 29 Nov 2026, 17:58 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 30 Nov 2026, 00:27 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
