@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796047094" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796104368" alt="Famous quote" width="100%">
 </p>
 
-> Turn the pain into power.
+> Life is a question and how we live it is our answer.
 >
-> Unknown
+> Gary Keller
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,32 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/">Why I can't sell you a €1 email inbox</a></h3>
-      <p>From jannis.io. 913 points on Hacker News, 427 comments. Posted by amaccuish.</p>
+      <h3><a href="https://github.com/QuixiAI/nvdriver">Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</a></h3>
+      <p>From github.com. 849 points on Hacker News, 418 comments. Posted by rreyes1979.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cmlywr43871do">How gaming chip maker Nvidia became an AI giant worth trillions  in charts</a></h3>
+      <p>In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://cirg.org/statements/1/">Initial Assessment of Anthropic's Findings on Lattice Cryptography</a></h3>
+      <p>From cirg.org. 461 points on Hacker News, 270 comments. Posted by nwcs.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cm0evxd9x850o">DWP cyber attack likely carried out using AI, says Burnham</a></h3>
+      <p>Online pensions and benefits systems are still offline following an attack which began on Thursday.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">We Must Pace the Frontier, Part 2</a></h3>
+      <p>https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-model...</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -446,33 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://bannedfromgoogle.com/">Banned from Google?</a></h3>
-      <p>From bannedfromgoogle.com. 727 points on Hacker News, 338 comments. Posted by ondas.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o">Pensions and benefits services still down after 'cyber incident'</a></h3>
-      <p>The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://twitter.com/AndrewCurran_/status/2127127873802911864">Anthropic has made a major breakthrough in theoretical cryptanalysis</a></h3>
-      <p>From twitter.com. 524 points on Hacker News, 453 comments. Posted by bifftastic.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cm15ekqvlezeo">OpenAI counter-sues Apple over alleged theft of trade secrets</a></h3>
-      <p>The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 30 Nov 2026, 13:58 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 01 Dec 2026, 05:52 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
