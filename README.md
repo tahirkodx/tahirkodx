@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796104368" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796180511" alt="Famous quote" width="100%">
 </p>
 
-> Life is a question and how we live it is our answer.
+> I dream my painting and I paint my dream.
 >
-> Gary Keller
+> Vincent van Gogh
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,42 +437,42 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://github.com/QuixiAI/nvdriver">Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</a></h3>
-      <p>From github.com. 849 points on Hacker News, 418 comments. Posted by rreyes1979.</p>
+      <h3><a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html">Warren Buffett has died</a></h3>
+      <p>https://berkshirehathaway.com/dec0126.pdf https://www.nbcnews.com/business/business-news/warren-buffet...</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cmlywr43871do">How gaming chip maker Nvidia became an AI giant worth trillions  in charts</a></h3>
-      <p>In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cm98x37pn9z2o">Could hackers take control of your car?</a></h3>
+      <p>Automotive security experts warn that cars are increasingly likely to be attacked by hackers.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://cirg.org/statements/1/">Initial Assessment of Anthropic's Findings on Lattice Cryptography</a></h3>
-      <p>From cirg.org. 461 points on Hacker News, 270 comments. Posted by nwcs.</p>
+      <h3><a href="https://www.aboutamazon.com/amazon-ergo">Amazon Ergo: A fast, cost-effective open-weights model</a></h3>
+      <p>https://techcrunch.com/2026/12/01/amazon-releases-its-first-... https://huggingface.co/Amazon-FMR/Ergo .</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cm0evxd9x850o">DWP cyber attack likely carried out using AI, says Burnham</a></h3>
-      <p>Online pensions and benefits systems are still offline following an attack which began on Thursday.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o">Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy</a></h3>
+      <p>The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">We Must Pace the Frontier, Part 2</a></h3>
-      <p>https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-model...</p>
+      <h3><a href="https://deadline.com/2026/12/michael-caine-dead-2-1237237066/">Michael Caine has died</a></h3>
+      <p>https://www.bbc.com/news/live/cq99erdvv2v4t https://www.theguardian.com/film/2026/dec/01/michael-caine-a.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c6174w90yr4eo">Three questions facing Nvidia's Jensen Huang as he appears before Congress</a></h3>
-      <p>The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o">Canada warns some public websites may go offline after AI cyber threats</a></h3>
+      <p>Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 01 Dec 2026, 05:52 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 02 Dec 2026, 03:01 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
