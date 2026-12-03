@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796180511" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796265507" alt="Famous quote" width="100%">
 </p>
 
-> I dream my painting and I paint my dream.
+> Most people spend more time and energy going around problems than in trying to solve them.
 >
-> Vincent van Gogh
+> Henry Ford
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,42 +437,42 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html">Warren Buffett has died</a></h3>
-      <p>https://berkshirehathaway.com/dec0126.pdf https://www.nbcnews.com/business/business-news/warren-buffet...</p>
+      <h3><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA advises immediate transition to post-quantum cryptography</a></h3>
+      <p>From nsa.gov. 1664 points on Hacker News, 878 comments. Posted by intunderflow.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cm98x37pn9z2o">Could hackers take control of your car?</a></h3>
-      <p>Automotive security experts warn that cars are increasingly likely to be attacked by hackers.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cw1l0r63np6qo">What we've learned and what we still don't know as Jensen Huang appears for public hearing</a></h3>
+      <p>The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.aboutamazon.com/amazon-ergo">Amazon Ergo: A fast, cost-effective open-weights model</a></h3>
-      <p>https://techcrunch.com/2026/12/01/amazon-releases-its-first-... https://huggingface.co/Amazon-FMR/Ergo .</p>
+      <h3><a href="https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this">Don't Trust People Who Talk Like This</a></h3>
+      <p>From honest-broker.com. 921 points on Hacker News, 411 comments. Posted by baud147258.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o">Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy</a></h3>
-      <p>The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c804wv23dk5yo">Hospitals, schools and power plants to be banned from paying hacker ransoms</a></h3>
+      <p>Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://deadline.com/2026/12/michael-caine-dead-2-1237237066/">Michael Caine has died</a></h3>
-      <p>https://www.bbc.com/news/live/cq99erdvv2v4t https://www.theguardian.com/film/2026/dec/01/michael-caine-a.</p>
+      <h3><a href="https://words.filippo.io/nsa-advisory/">What to Make of the NSA Advisory</a></h3>
+      <p>From words.filippo.io. 586 points on Hacker News, 178 comments. Posted by jvdheyden.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o">Canada warns some public websites may go offline after AI cyber threats</a></h3>
-      <p>Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cr62pdz2d67eo">Huang's Nvidia comeback sends troubling message to women, tech leaders say</a></h3>
+      <p>The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 02 Dec 2026, 03:01 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 03 Dec 2026, 02:38 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
