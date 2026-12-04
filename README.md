@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796396580" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796423783" alt="Famous quote" width="100%">
 </p>
 
-> The details are not the details. They make the design.
+> Tenderness and kindness are not signs of weakness and despair, but manifestations of strength and resolution.
 >
-> Charles Eames
+> Kahlil Gibran
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.superlogical.com/updates/rex-available-to-everyone">Rex is now available to everyone</a></h3>
-      <p>From superlogical.com. 969 points on Hacker News, 339 comments. Posted by kylebarron.</p>
+      <h3><a href="https://an.dywa.ng/ecc.html">Did AI rediscover a cryptographic attack NSA had known since 2015?</a></h3>
+      <p>From an.dywa.ng. 643 points on Hacker News, 454 comments. Posted by cbeuw.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cqgm340l8x41o">Nvidia shares tumble and US markets slide on ongoing AI concerns</a></h3>
+      <p>Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/">US banks are sharing Social Security numbers with advertising giants Reddit, X</a></h3>
+      <p>From melurna.com. 604 points on Hacker News, 240 comments. Posted by DeepLogin.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://openeurollm.eu/blog/prelude-announcement">Prelude 9B open European model</a></h3>
-      <p>From openeurollm.eu. 934 points on Hacker News, 253 comments. Posted by magru.</p>
+      <h3><a href="https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/">Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)</a></h3>
+      <p>From reddit.com. 540 points on Hacker News, 307 comments. Posted by sheep1165.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -458,21 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security.</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://blog.cloudflare.com/project-quantum-leap/">Cloudflare will be fully post-quantum in 2027</a></h3>
-      <p>From blog.cloudflare.com. 885 points on Hacker News, 443 comments. Posted by jupenur.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cq98xjre6jeno">Game companies told to do more to protect children from loot boxes</a></h3>
-      <p>The government says agreements with game companies are not working, but stops short of legislation.</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 04 Dec 2026, 15:03 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 04 Dec 2026, 22:36 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
