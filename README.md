@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796358761" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796396580" alt="Famous quote" width="100%">
 </p>
 
-> Imagination is more important than knowledge.
+> The details are not the details. They make the design.
 >
-> Albert Einstein
+> Charles Eames
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,20 +437,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://openeurollm.eu/blog/prelude-announcement">Prelude 9B open European model</a></h3>
-      <p>From openeurollm.eu. 836 points on Hacker News, 210 comments. Posted by magru.</p>
+      <h3><a href="https://www.superlogical.com/updates/rex-available-to-everyone">Rex is now available to everyone</a></h3>
+      <p>From superlogical.com. 969 points on Hacker News, 339 comments. Posted by kylebarron.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cwn70dlxn31vo">Why people see totally different social media comments</a></h3>
-      <p>Why do Facebook and Instagram show different comments to different people and does it matter?</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cq4gnw481y3mo">Tech giants agree to 10 rules for AI development after meeting with the King</a></h3>
+      <p>The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://blog.cloudflare.com/project-quantum-leap/">Cloudflare will be fully post-quantum in 2027</a></h3>
-      <p>From blog.cloudflare.com. 790 points on Hacker News, 415 comments. Posted by jupenur.</p>
+      <h3><a href="https://openeurollm.eu/blog/prelude-announcement">Prelude 9B open European model</a></h3>
+      <p>From openeurollm.eu. 934 points on Hacker News, 253 comments. Posted by magru.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,18 +461,18 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.superlogical.com/updates/rex-available-to-everyone">Rex is now available to everyone</a></h3>
-      <p>From superlogical.com. 730 points on Hacker News, 255 comments. Posted by kylebarron.</p>
+      <h3><a href="https://blog.cloudflare.com/project-quantum-leap/">Cloudflare will be fully post-quantum in 2027</a></h3>
+      <p>From blog.cloudflare.com. 885 points on Hacker News, 443 comments. Posted by jupenur.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cw1l0r63np6qo">The biggest revelations of Jensen Huang's week in Washington</a></h3>
-      <p>The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cq98xjre6jeno">Game companies told to do more to protect children from loot boxes</a></h3>
+      <p>The government says agreements with game companies are not working, but stops short of legislation.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 04 Dec 2026, 04:32 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 04 Dec 2026, 15:03 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
