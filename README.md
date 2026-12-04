@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796265507" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796358761" alt="Famous quote" width="100%">
 </p>
 
-> Most people spend more time and energy going around problems than in trying to solve them.
+> Imagination is more important than knowledge.
 >
-> Henry Ford
+> Albert Einstein
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,42 +437,42 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA advises immediate transition to post-quantum cryptography</a></h3>
-      <p>From nsa.gov. 1664 points on Hacker News, 878 comments. Posted by intunderflow.</p>
+      <h3><a href="https://openeurollm.eu/blog/prelude-announcement">Prelude 9B open European model</a></h3>
+      <p>From openeurollm.eu. 836 points on Hacker News, 210 comments. Posted by magru.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cw1l0r63np6qo">What we've learned and what we still don't know as Jensen Huang appears for public hearing</a></h3>
-      <p>The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cwn70dlxn31vo">Why people see totally different social media comments</a></h3>
+      <p>Why do Facebook and Instagram show different comments to different people and does it matter?</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this">Don't Trust People Who Talk Like This</a></h3>
-      <p>From honest-broker.com. 921 points on Hacker News, 411 comments. Posted by baud147258.</p>
+      <h3><a href="https://blog.cloudflare.com/project-quantum-leap/">Cloudflare will be fully post-quantum in 2027</a></h3>
+      <p>From blog.cloudflare.com. 790 points on Hacker News, 415 comments. Posted by jupenur.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c804wv23dk5yo">Hospitals, schools and power plants to be banned from paying hacker ransoms</a></h3>
-      <p>Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo">Jensen Huang says AI chips were smuggled into China in bruising Senate hearing</a></h3>
+      <p>The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://words.filippo.io/nsa-advisory/">What to Make of the NSA Advisory</a></h3>
-      <p>From words.filippo.io. 586 points on Hacker News, 178 comments. Posted by jvdheyden.</p>
+      <h3><a href="https://www.superlogical.com/updates/rex-available-to-everyone">Rex is now available to everyone</a></h3>
+      <p>From superlogical.com. 730 points on Hacker News, 255 comments. Posted by kylebarron.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cr62pdz2d67eo">Huang's Nvidia comeback sends troubling message to women, tech leaders say</a></h3>
-      <p>The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cw1l0r63np6qo">The biggest revelations of Jensen Huang's week in Washington</a></h3>
+      <p>The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 03 Dec 2026, 02:38 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 04 Dec 2026, 04:32 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
