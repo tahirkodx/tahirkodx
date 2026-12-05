@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796423783" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796457669" alt="Famous quote" width="100%">
 </p>
 
-> Tenderness and kindness are not signs of weakness and despair, but manifestations of strength and resolution.
+> Perseverance and spirit have done wonders in all ages.
 >
-> Kahlil Gibran
+> George Washington
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -438,41 +438,41 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://an.dywa.ng/ecc.html">Did AI rediscover a cryptographic attack NSA had known since 2015?</a></h3>
-      <p>From an.dywa.ng. 643 points on Hacker News, 454 comments. Posted by cbeuw.</p>
+      <p>From an.dywa.ng. 865 points on Hacker News, 599 comments. Posted by cbeuw.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cqgm340l8x41o">Nvidia shares tumble and US markets slide on ongoing AI concerns</a></h3>
-      <p>Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.</p>
+      <h3><a href="https://www.bbc.co.uk/news/videos/cm7427nlk0yko">Meet the face behind a viral AI chatbot</a></h3>
+      <p>An AI chatbot modelled on a real person has gone viral, with some clips of its interactions being viewed more than 70 million times.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/">US banks are sharing Social Security numbers with advertising giants Reddit, X</a></h3>
-      <p>From melurna.com. 604 points on Hacker News, 240 comments. Posted by DeepLogin.</p>
+      <h3><a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/">Intellectual Debt After Generative AI</a></h3>
+      <p>From noemamag.com. 555 points on Hacker News, 381 comments. Posted by theanonymousone.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cq4gnw481y3mo">Tech giants agree to 10 rules for AI development after meeting with the King</a></h3>
-      <p>The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o">Keep AI under human control or risk extinction, Anthropic investor warns</a></h3>
+      <p>Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects "human extinction in the next few years".</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/">Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)</a></h3>
-      <p>From reddit.com. 540 points on Hacker News, 307 comments. Posted by sheep1165.</p>
+      <h3><a href="https://cleanyour.tv">CleanYourTV: Remove Ads and Bloat from Android TV and Google TV</a></h3>
+      <p>From cleanyour.tv. 502 points on Hacker News, 169 comments. Posted by kls0e.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo">Jensen Huang says AI chips were smuggled into China in bruising Senate hearing</a></h3>
-      <p>The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cw1l0r63np6qo">The biggest revelations of Jensen Huang's week in Washington</a></h3>
+      <p>The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 04 Dec 2026, 22:36 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 05 Dec 2026, 08:01 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
