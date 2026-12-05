@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796457669" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796494174" alt="Famous quote" width="100%">
 </p>
 
-> Perseverance and spirit have done wonders in all ages.
+> The details are not the details. They make the design.
 >
-> George Washington
+> Charles Eames
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,20 +437,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://an.dywa.ng/ecc.html">Did AI rediscover a cryptographic attack NSA had known since 2015?</a></h3>
-      <p>From an.dywa.ng. 865 points on Hacker News, 599 comments. Posted by cbeuw.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/videos/cm7427nlk0yko">Meet the face behind a viral AI chatbot</a></h3>
-      <p>An AI chatbot modelled on a real person has gone viral, with some clips of its interactions being viewed more than 70 million times.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/">Intellectual Debt After Generative AI</a></h3>
-      <p>From noemamag.com. 555 points on Hacker News, 381 comments. Posted by theanonymousone.</p>
+      <h3><a href="https://tornikeo.com/your-attention-costs-100k/">Your Attention Costs $100k</a></h3>
+      <p>From tornikeo.com. 825 points on Hacker News, 376 comments. Posted by tornikeo.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,18 +449,30 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://cleanyour.tv">CleanYourTV: Remove Ads and Bloat from Android TV and Google TV</a></h3>
-      <p>From cleanyour.tv. 502 points on Hacker News, 169 comments. Posted by kls0e.</p>
+      <h3><a href="https://echo.ls/dots-cwc/">My OpenAI Dot made a discovery without me asking</a></h3>
+      <p>From echo.ls. 773 points on Hacker News, 389 comments. Posted by maplet.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cw1l0r63np6qo">The biggest revelations of Jensen Huang's week in Washington</a></h3>
-      <p>The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.</p>
+      <h3><a href="https://www.bbc.co.uk/news/videos/cw20x41m4n82o">Anthropic investor warns of 'human extinction' threat from AI</a></h3>
+      <p>Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/">Intellectual Debt After Generative AI</a></h3>
+      <p>From noemamag.com. 657 points on Hacker News, 440 comments. Posted by theanonymousone.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/videos/cm7427nlk0yko">Meet the face behind a viral AI chatbot</a></h3>
+      <p>An AI chatbot modelled on a real person has gone viral, with some clips of its interactions being viewed more than 70 million times.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 05 Dec 2026, 08:01 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 05 Dec 2026, 18:09 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
