@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796543299" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796579949" alt="Famous quote" width="100%">
 </p>
 
-> Thinking is the hardest work there is, which is probably the reason why so few engage in it.
+> You can only lose something that you have, but you cannot lose something that you are.
 >
-> Henry Ford
+> Eckhart Tolle
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.anthropic.com/news/joint-statement-cryptography">Joint statement from Anthropic and OpenAI on recent advances in cryptography</a></h3>
-      <p>https://openai.com/index/joint-statement-recent-advances-cry...</p>
+      <h3><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">The bitter lesson for agent memory</a></h3>
+      <p>From hatchery.build. 478 points on Hacker News, 147 comments. Posted by tosh.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +449,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://owlsintowels.org/">Owls in Towels</a></h3>
-      <p>From owlsintowels.org. 425 points on Hacker News, 43 comments. Posted by jjgreen.</p>
+      <h3><a href="https://www.openbridge.no">OpenBridge, a modern standard for industrial UIs</a></h3>
+      <p>From openbridge.no. 437 points on Hacker News, 98 comments. Posted by starkparker.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://mistral.ai/products/vibe/">Mistral Vibe: The coding agent for chonky codebases</a></h3>
-      <p>From mistral.ai. 385 points on Hacker News, 131 comments. Posted by doener.</p>
+      <h3><a href="https://blog.ovalerio.net/archives/3359">The need for at least a third mobile OS option</a></h3>
+      <p>From blog.ovalerio.net. 394 points on Hacker News, 332 comments. Posted by brazukadev.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 06 Dec 2026, 07:48 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 06 Dec 2026, 17:59 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
