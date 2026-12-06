@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796516061" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796543299" alt="Famous quote" width="100%">
 </p>
 
-> If you have only one smile in you give it to the people you love.
+> Thinking is the hardest work there is, which is probably the reason why so few engage in it.
 >
-> Maya Angelou
+> Henry Ford
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://tornikeo.com/your-attention-costs-100k/">Your Attention Costs $100k</a></h3>
-      <p>From tornikeo.com. 975 points on Hacker News, 427 comments. Posted by tornikeo.</p>
+      <h3><a href="https://www.anthropic.com/news/joint-statement-cryptography">Joint statement from Anthropic and OpenAI on recent advances in cryptography</a></h3>
+      <p>https://openai.com/index/joint-statement-recent-advances-cry...</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cwm25d75l8gro">Hits, misses and hidden gems, the games that made 2026</a></h3>
+      <p>These are the games that caught our attention, and what they told us about the wider video game industry.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://owlsintowels.org/">Owls in Towels</a></h3>
+      <p>From owlsintowels.org. 425 points on Hacker News, 43 comments. Posted by jjgreen.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.anthropic.com/news/joint-statement-cryptography">Joint statement from Anthropic and OpenAI on recent advances in cryptography</a></h3>
-      <p>https://openai.com/index/joint-statement-recent-advances-cry...</p>
+      <h3><a href="https://mistral.ai/products/vibe/">Mistral Vibe: The coding agent for chonky codebases</a></h3>
+      <p>From mistral.ai. 385 points on Hacker News, 131 comments. Posted by doener.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -458,21 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects "human extinction in the next few years".</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems">Google Play Integrity locks out alternative operating systems</a></h3>
-      <p>From consumerrights.wiki. 795 points on Hacker News, 423 comments. Posted by DeepLogin.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/videos/cw20x41m4n82o">Anthropic investor warns of 'human extinction' threat from AI</a></h3>
-      <p>Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must.</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 06 Dec 2026, 00:14 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 06 Dec 2026, 07:48 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
