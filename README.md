@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796602969" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796651335" alt="Famous quote" width="100%">
 </p>
 
-> Optimism, when applied to your life, develops strength and peace within you.
+> In order to attain the impossible, one must attempt the absurd.
 >
-> Norman Vincent Peale
+> Miguel de Cervantes
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -438,7 +438,31 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://hy.tencent.ai/research/hymath?langVersion=en">Making open-source models reliable research assistants for mathematicians</a></h3>
-      <p>From hy.tencent.ai. 745 points on Hacker News, 279 comments. Posted by iamjs.</p>
+      <p>From hy.tencent.ai. 944 points on Hacker News, 327 comments. Posted by iamjs.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c60mdjxzvrero">OpenAI boss says US government wants closer ties with AI firms over security risks</a></h3>
+      <p>The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://chetaslua.github.io/pelican-ride/">Pelican Ride  a 3D ASCII pelican on a bicycle, rendered in a single &lt;pre&gt;</a></h3>
+      <p>From chetaslua.github.io. 589 points on Hacker News, 133 comments. Posted by FiderHi.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c54gn3mwgx8no">India wants to be a chip powerhouse. What's standing in its way?</a></h3>
+      <p>Despite a government push, catching up with Taiwan or South Korea will take time, say experts.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://www.dogatekin.com/blog/zurich-cryptogram/">Cracking the cryptogram in a Zürich law firm's window</a></h3>
+      <p>From dogatekin.com. 573 points on Hacker News, 94 comments. Posted by thetrustworthy.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -446,33 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>These are the games that caught our attention, and what they told us about the wider video game industry.</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb">LLM UI smells and how to avoid them</a></h3>
-      <p>From gist.github.com. 658 points on Hacker News, 274 comments. Posted by supermatt.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/ckreg03197ygo">OpenAI and Anthropic say their discovery prompted US encryption warning</a></h3>
-      <p>The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">The bitter lesson for agent memory</a></h3>
-      <p>From hatchery.build. 554 points on Hacker News, 172 comments. Posted by tosh.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o">Keep AI under human control or risk extinction, Anthropic investor warns</a></h3>
-      <p>Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects "human extinction in the next few years".</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 07 Dec 2026, 00:22 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 07 Dec 2026, 13:48 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
