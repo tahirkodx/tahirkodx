@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796579949" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796602969" alt="Famous quote" width="100%">
 </p>
 
-> You can only lose something that you have, but you cannot lose something that you are.
+> Optimism, when applied to your life, develops strength and peace within you.
 >
-> Eckhart Tolle
+> Norman Vincent Peale
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">The bitter lesson for agent memory</a></h3>
-      <p>From hatchery.build. 478 points on Hacker News, 147 comments. Posted by tosh.</p>
+      <h3><a href="https://hy.tencent.ai/research/hymath?langVersion=en">Making open-source models reliable research assistants for mathematicians</a></h3>
+      <p>From hy.tencent.ai. 745 points on Hacker News, 279 comments. Posted by iamjs.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +449,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.openbridge.no">OpenBridge, a modern standard for industrial UIs</a></h3>
-      <p>From openbridge.no. 437 points on Hacker News, 98 comments. Posted by starkparker.</p>
+      <h3><a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb">LLM UI smells and how to avoid them</a></h3>
+      <p>From gist.github.com. 658 points on Hacker News, 274 comments. Posted by supermatt.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://blog.ovalerio.net/archives/3359">The need for at least a third mobile OS option</a></h3>
-      <p>From blog.ovalerio.net. 394 points on Hacker News, 332 comments. Posted by brazukadev.</p>
+      <h3><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">The bitter lesson for agent memory</a></h3>
+      <p>From hatchery.build. 554 points on Hacker News, 172 comments. Posted by tosh.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 06 Dec 2026, 17:59 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 07 Dec 2026, 00:22 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
