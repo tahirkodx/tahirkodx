@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796704088" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796755568" alt="Famous quote" width="100%">
 </p>
 
-> To be fully alive, fully human, and completely awake is to be continually thrown out of the nest.
+> We must create our own world or we will die from inaction.
 >
-> Pema Chodron
+> Robert Greene
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -442,37 +442,37 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo">'Not good', Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy</a></h3>
-      <p>Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c5vg2zxnz743o">World on borrowed time with AI safety, Microsoft warns</a></h3>
+      <p>Microsoft president Brad Smith says the world should not wait for "something truly catastrophic" before acting.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/">Critical Vulnerability Chain in TeamViewer Clients</a></h3>
-      <p>From teamviewer.com. 531 points on Hacker News, 146 comments. Posted by gaybees.</p>
+      <h3><a href="https://news.ycombinator.com/item?id=50805617">Ten years ago I asked HN for help</a></h3>
+      <p>2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo">Seven key questions about the UK's social media ban for under-16s</a></h3>
-      <p>When will the social media ban come in, what's included, how will age checks work and other questions answered.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c620521px5xzo">Social media ban will be 'emergency brake' for online harm to children, government says</a></h3>
+      <p>The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/">No Internet, No Problem: LoRa for an Off-Grid Alpine Hut</a></h3>
-      <p>From jakobmaier.at. 523 points on Hacker News, 170 comments. Posted by quintussss.</p>
+      <h3><a href="https://www.openwall.com/lists/oss-security/2026/12/07/3">Unprivileged users can hijack TCP ports on Linux kernels since 4.11</a></h3>
+      <p>https://agus.red/writeups/tcp-port-hijack/</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c6ly59eq830po">UK social media ban for under-16s to start on 26 May</a></h3>
-      <p>The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/ckn90q9y3geyo">Retail giant Woolworths and Australia Post hit by suspected cyber-attacks</a></h3>
+      <p>The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 08 Dec 2026, 04:28 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 08 Dec 2026, 18:46 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
