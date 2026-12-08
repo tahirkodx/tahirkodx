@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796651335" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796704088" alt="Famous quote" width="100%">
 </p>
 
-> In order to attain the impossible, one must attempt the absurd.
+> To be fully alive, fully human, and completely awake is to be continually thrown out of the nest.
 >
-> Miguel de Cervantes
+> Pema Chodron
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,42 +437,42 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://hy.tencent.ai/research/hymath?langVersion=en">Making open-source models reliable research assistants for mathematicians</a></h3>
-      <p>From hy.tencent.ai. 944 points on Hacker News, 327 comments. Posted by iamjs.</p>
+      <h3><a href="https://news.ycombinator.com/item?id=50798828">Thank You HN: Six Years of Mathematics</a></h3>
+      <p>Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c60mdjxzvrero">OpenAI boss says US government wants closer ties with AI firms over security risks</a></h3>
-      <p>The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo">'Not good', Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy</a></h3>
+      <p>Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://chetaslua.github.io/pelican-ride/">Pelican Ride  a 3D ASCII pelican on a bicycle, rendered in a single &lt;pre&gt;</a></h3>
-      <p>From chetaslua.github.io. 589 points on Hacker News, 133 comments. Posted by FiderHi.</p>
+      <h3><a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/">Critical Vulnerability Chain in TeamViewer Clients</a></h3>
+      <p>From teamviewer.com. 531 points on Hacker News, 146 comments. Posted by gaybees.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c54gn3mwgx8no">India wants to be a chip powerhouse. What's standing in its way?</a></h3>
-      <p>Despite a government push, catching up with Taiwan or South Korea will take time, say experts.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo">Seven key questions about the UK's social media ban for under-16s</a></h3>
+      <p>When will the social media ban come in, what's included, how will age checks work and other questions answered.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.dogatekin.com/blog/zurich-cryptogram/">Cracking the cryptogram in a Zürich law firm's window</a></h3>
-      <p>From dogatekin.com. 573 points on Hacker News, 94 comments. Posted by thetrustworthy.</p>
+      <h3><a href="https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/">No Internet, No Problem: LoRa for an Off-Grid Alpine Hut</a></h3>
+      <p>From jakobmaier.at. 523 points on Hacker News, 170 comments. Posted by quintussss.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cwm25d75l8gro">Hits, misses and hidden gems, the games that made 2026</a></h3>
-      <p>These are the games that caught our attention, and what they told us about the wider video game industry.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c6ly59eq830po">UK social media ban for under-16s to start on 26 May</a></h3>
+      <p>The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 07 Dec 2026, 13:48 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 08 Dec 2026, 04:28 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
