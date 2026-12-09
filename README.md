@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796755568" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796795696" alt="Famous quote" width="100%">
 </p>
 
-> We must create our own world or we will die from inaction.
+> Normal is the average of deviance.
 >
-> Robert Greene
+> Rita Mae Brown
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,42 +437,42 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://news.ycombinator.com/item?id=50798828">Thank You HN: Six Years of Mathematics</a></h3>
-      <p>Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University.</p>
+      <h3><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Nano Banana 3</a></h3>
+      <p>From blog.google. 951 points on Hacker News, 475 comments. Posted by ollin.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c5vg2zxnz743o">World on borrowed time with AI safety, Microsoft warns</a></h3>
-      <p>Microsoft president Brad Smith says the world should not wait for "something truly catastrophic" before acting.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c8lydp7pgr76o">Cyber-attack shuts online operations of Australia's largest supermarket</a></h3>
+      <p>Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://news.ycombinator.com/item?id=50805617">Ten years ago I asked HN for help</a></h3>
-      <p>2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because.</p>
+      <h3><a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end">On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</a></h3>
+      <p>From lesswrong.com. 778 points on Hacker News, 537 comments. Posted by encyclopedism.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c620521px5xzo">Social media ban will be 'emergency brake' for online harm to children, government says</a></h3>
-      <p>The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cmg46px4gee7o">Anthropic restricts new AI models over hacking fears as cyber-security warnings grow</a></h3>
+      <p>Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.openwall.com/lists/oss-security/2026/12/07/3">Unprivileged users can hijack TCP ports on Linux kernels since 4.11</a></h3>
-      <p>https://agus.red/writeups/tcp-port-hijack/</p>
+      <h3><a href="https://news.ycombinator.com/item?id=50808749">Ask HN: I'm burned out</a></h3>
+      <p>I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/ckn90q9y3geyo">Retail giant Woolworths and Australia Post hit by suspected cyber-attacks</a></h3>
-      <p>The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cmx29j2918xro">A resurgence for the soap that grows on trees</a></h3>
+      <p>After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 08 Dec 2026, 18:46 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 09 Dec 2026, 05:54 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
