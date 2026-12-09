@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796795696" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796851269" alt="Famous quote" width="100%">
 </p>
 
-> Normal is the average of deviance.
+> No great mind has ever existed without a touch of madness.
 >
-> Rita Mae Brown
+> Aristotle
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,42 +437,42 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Nano Banana 3</a></h3>
-      <p>From blog.google. 951 points on Hacker News, 475 comments. Posted by ollin.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c8lydp7pgr76o">Cyber-attack shuts online operations of Australia's largest supermarket</a></h3>
-      <p>Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
       <h3><a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end">On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</a></h3>
-      <p>From lesswrong.com. 778 points on Hacker News, 537 comments. Posted by encyclopedism.</p>
+      <p>From lesswrong.com. 1066 points on Hacker News, 664 comments. Posted by encyclopedism.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cmg46px4gee7o">Anthropic restricts new AI models over hacking fears as cyber-security warnings grow</a></h3>
-      <p>Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo">NI numbers and account information stolen in Hargreaves Lansdown cyber-attack</a></h3>
+      <p>Other personal information including names and dates of birth was compromised in the incident.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://news.ycombinator.com/item?id=50808749">Ask HN: I'm burned out</a></h3>
-      <p>I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic.</p>
+      <h3><a href="https://github.com/google/anneal">Anneal  Formal verification for Rust programs in Lean 4</a></h3>
+      <p>From github.com. 718 points on Hacker News, 205 comments. Posted by droidjj.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cmx29j2918xro">A resurgence for the soap that grows on trees</a></h3>
-      <p>After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go">Businesses told to patch systems over vulnerability in Microsoft software</a></h3>
+      <p>The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://web.eecs.umich.edu/~paulgrub/essay.html">Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</a></h3>
+      <p>From web.eecs.umich.edu. 482 points on Hacker News, 190 comments. Posted by tptacek.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c6jd7pvllve8o">Megaspeed denies links to man accused of diverting Nvidia chips to China</a></h3>
+      <p>Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 09 Dec 2026, 05:54 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 09 Dec 2026, 21:21 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
