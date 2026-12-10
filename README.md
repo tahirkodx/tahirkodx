@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796851269" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796913296" alt="Famous quote" width="100%">
 </p>
 
-> No great mind has ever existed without a touch of madness.
+> It is important that we forgive ourselves for making mistakes. We need to learn from our errors and move on.
 >
-> Aristotle
+> Steve Maraboli
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,42 +437,42 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end">On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</a></h3>
-      <p>From lesswrong.com. 1066 points on Hacker News, 664 comments. Posted by encyclopedism.</p>
+      <h3><a href="https://soghoian.net/blog/internet-needs-new-locks/">The internet needs new locks. Don't let NSA pick them</a></h3>
+      <p>From soghoian.net. 1198 points on Hacker News, 486 comments. Posted by charlieok.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo">NI numbers and account information stolen in Hargreaves Lansdown cyber-attack</a></h3>
-      <p>Other personal information including names and dates of birth was compromised in the incident.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c8lydr5k9wryo">Hargreaves Lansdown customers struggle to access checking service after cyber-attack</a></h3>
+      <p>Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://github.com/google/anneal">Anneal  Formal verification for Rust programs in Lean 4</a></h3>
-      <p>From github.com. 718 points on Hacker News, 205 comments. Posted by droidjj.</p>
+      <h3><a href="https://hyperknot.com/blog/github-sponsors-fee-bug/">GitHub Sponsors took a $1k fee on a $1k donation</a></h3>
+      <p>From hyperknot.com. 1053 points on Hacker News, 200 comments. Posted by hyperknot.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go">Businesses told to patch systems over vulnerability in Microsoft software</a></h3>
-      <p>The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o">ChatGPT spots man is having stroke in chat about tech support</a></h3>
+      <p>ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://web.eecs.umich.edu/~paulgrub/essay.html">Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</a></h3>
-      <p>From web.eecs.umich.edu. 482 points on Hacker News, 190 comments. Posted by tptacek.</p>
+      <h3><a href="https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/">After Oakland installed classroom air purifiers, kids missed less school</a></h3>
+      <p>From oaklandside.org. 673 points on Hacker News, 316 comments. Posted by ceejayoz.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c6jd7pvllve8o">Megaspeed denies links to man accused of diverting Nvidia chips to China</a></h3>
-      <p>Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cmde1j27l2r8o">Data of 1.7 million passengers stolen in Singapore Changi airport hack</a></h3>
+      <p>The airport is now warning passengers to be on alert for scam calls or emails.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 09 Dec 2026, 21:21 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 10 Dec 2026, 14:34 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
