@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796913296" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796974793" alt="Famous quote" width="100%">
 </p>
 
-> It is important that we forgive ourselves for making mistakes. We need to learn from our errors and move on.
+> Challenge yourself to find the good and beautiful thing inside of everyone.
 >
-> Steve Maraboli
+> Mark Manson
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,42 +437,42 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://soghoian.net/blog/internet-needs-new-locks/">The internet needs new locks. Don't let NSA pick them</a></h3>
-      <p>From soghoian.net. 1198 points on Hacker News, 486 comments. Posted by charlieok.</p>
+      <h3><a href="http://blog.rongarret.info/2026/12/worst-car-rental-ever.html">Worst Car Rental Ever</a></h3>
+      <p>From blog.rongarret.info. 641 points on Hacker News, 370 comments. Posted by lisper.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c8lydr5k9wryo">Hargreaves Lansdown customers struggle to access checking service after cyber-attack</a></h3>
-      <p>Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c3n0lvylpgevo">Harry, Meghan and ex-PMs' passports appear to have been exposed in breach</a></h3>
+      <p>The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://hyperknot.com/blog/github-sponsors-fee-bug/">GitHub Sponsors took a $1k fee on a $1k donation</a></h3>
-      <p>From hyperknot.com. 1053 points on Hacker News, 200 comments. Posted by hyperknot.</p>
+      <h3><a href="https://www.ff.bio/ui/evangelion">Evangelion UI</a></h3>
+      <p>From ff.bio. 605 points on Hacker News, 113 comments. Posted by frownyface.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o">ChatGPT spots man is having stroke in chat about tech support</a></h3>
-      <p>ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c6d71w0v1030o">Who is Time Person of The Year Dario Amodei?</a></h3>
+      <p>It comes as advances made by AI are triggering increased concerns about the technology.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/">After Oakland installed classroom air purifiers, kids missed less school</a></h3>
-      <p>From oaklandside.org. 673 points on Hacker News, 316 comments. Posted by ceejayoz.</p>
+      <h3><a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/">GitLab pushes a prompt injection to every instance</a></h3>
+      <p>From blog.dera.page. 580 points on Hacker News, 308 comments. Posted by gwehrli.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cmde1j27l2r8o">Data of 1.7 million passengers stolen in Singapore Changi airport hack</a></h3>
-      <p>The airport is now warning passengers to be on alert for scam calls or emails.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cv4g171z0e99o">Why packaging is becoming collectable</a></h3>
+      <p>Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 10 Dec 2026, 14:34 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 11 Dec 2026, 07:39 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
