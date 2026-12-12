@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1796974793" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797042958" alt="Famous quote" width="100%">
 </p>
 
-> Challenge yourself to find the good and beautiful thing inside of everyone.
+> There's no scarcity of opportunity to make a living at what you love. There is only a scarcity of resolve to make it happen.
 >
-> Mark Manson
+> Wayne Dyer
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,42 +437,42 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="http://blog.rongarret.info/2026/12/worst-car-rental-ever.html">Worst Car Rental Ever</a></h3>
-      <p>From blog.rongarret.info. 641 points on Hacker News, 370 comments. Posted by lisper.</p>
+      <h3><a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants">Dario Amodei wants to destroy open LLMs through the TRACE Act?</a></h3>
+      <p>See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cwgkl47djn35o">Ryanair reports data breach, affecting half a million passengers</a></h3>
+      <p>UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://openai.com/index/introducing-gpt-6-3-astra/">GPT-6.3 Astra</a></h3>
+      <p>https://x.com/ArtificialAnlys/status/2131467792155312418</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo">Jensen Huang was unsure if he had security clearance. How is that possible?</a></h3>
+      <p>The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://openface.co/">OpenFace  A permanent archive for open-source AI models</a></h3>
+      <p>From openface.co. 898 points on Hacker News, 179 comments. Posted by RachelF.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
       <h3><a href="https://www.bbc.co.uk/news/articles/c3n0lvylpgevo">Harry, Meghan and ex-PMs' passports appear to have been exposed in breach</a></h3>
-      <p>The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.ff.bio/ui/evangelion">Evangelion UI</a></h3>
-      <p>From ff.bio. 605 points on Hacker News, 113 comments. Posted by frownyface.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c6d71w0v1030o">Who is Time Person of The Year Dario Amodei?</a></h3>
-      <p>It comes as advances made by AI are triggering increased concerns about the technology.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/">GitLab pushes a prompt injection to every instance</a></h3>
-      <p>From blog.dera.page. 580 points on Hacker News, 308 comments. Posted by gwehrli.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cv4g171z0e99o">Why packaging is becoming collectable</a></h3>
-      <p>Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.</p>
+      <p>The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 11 Dec 2026, 07:39 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 12 Dec 2026, 02:35 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
