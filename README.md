@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797042958" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797100310" alt="Famous quote" width="100%">
 </p>
 
-> There's no scarcity of opportunity to make a living at what you love. There is only a scarcity of resolve to make it happen.
+> Wherever you are, it's the place you need to be.
 >
-> Wayne Dyer
+> Maxime Lagace
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,20 +437,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants">Dario Amodei wants to destroy open LLMs through the TRACE Act?</a></h3>
-      <p>See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856</p>
+      <h3><a href="https://openai.com/index/introducing-gpt-6-3-astra/">GPT-6.3 Astra</a></h3>
+      <p>https://x.com/ArtificialAnlys/status/2131467792155312418</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cwgkl47djn35o">Ryanair reports data breach, affecting half a million passengers</a></h3>
-      <p>UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cwgkl47djn35o">Ryanair and Jet2 hit by data breach on 575,000 passengers</a></h3>
+      <p>Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their "limited personal data" impacted</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://openai.com/index/introducing-gpt-6-3-astra/">GPT-6.3 Astra</a></h3>
-      <p>https://x.com/ArtificialAnlys/status/2131467792155312418</p>
+      <h3><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">Search smuggling: AI rigs its research to prove its point</a></h3>
+      <p>From danshapiro.com. 558 points on Hacker News, 156 comments. Posted by LatentFox.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://openface.co/">OpenFace  A permanent archive for open-source AI models</a></h3>
-      <p>From openface.co. 898 points on Hacker News, 179 comments. Posted by RachelF.</p>
+      <h3><a href="https://cryptography-letter.ai">A Statement from Cryptography Researchers</a></h3>
+      <p>From cryptography-letter.ai. 523 points on Hacker News, 157 comments. Posted by johnwards.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 12 Dec 2026, 02:35 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 12 Dec 2026, 18:31 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
