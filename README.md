@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797100310" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797152982" alt="Famous quote" width="100%">
 </p>
 
-> Wherever you are, it's the place you need to be.
+> Use your smile to change the world but don't let the world change your smile.
 >
-> Maxime Lagace
+> Unknown
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://openai.com/index/introducing-gpt-6-3-astra/">GPT-6.3 Astra</a></h3>
-      <p>https://x.com/ArtificialAnlys/status/2131467792155312418</p>
+      <h3><a href="https://asteriskmag.com/issues/15/how-diplomats-see-the-world">How Diplomats See the World</a></h3>
+      <p>From asteriskmag.com. 741 points on Hacker News, 183 comments. Posted by jdjxicndkso.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +449,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">Search smuggling: AI rigs its research to prove its point</a></h3>
-      <p>From danshapiro.com. 558 points on Hacker News, 156 comments. Posted by LatentFox.</p>
+      <h3><a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf">The abc conjecture [pdf]</a></h3>
+      <p>From github.com. 553 points on Hacker News, 516 comments. Posted by asdfologist.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://cryptography-letter.ai">A Statement from Cryptography Researchers</a></h3>
-      <p>From cryptography-letter.ai. 523 points on Hacker News, 157 comments. Posted by johnwards.</p>
+      <h3><a href="https://science.caseyhandmer.com/alzheimers/">I found re-used images in Alzheimer's papers</a></h3>
+      <p>From science.caseyhandmer.com. 507 points on Hacker News, 230 comments. Posted by momentmaker.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 12 Dec 2026, 18:31 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 13 Dec 2026, 09:09 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
