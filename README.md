@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797210347" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797277113" alt="Famous quote" width="100%">
 </p>
 
-> Judgments prevent us from seeing the good that lies beyond appearances.
+> The most difficult times for many of us are the ones we give ourselves.
 >
-> Wayne Dyer
+> Pema Chodron
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,42 +437,42 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://news.ycombinator.com/item?id=50872798">Ask HN: What are you optimistic about?</a></h3>
-      <p>I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org.</p>
+      <h3><a href="https://tadhglewis.dev/github-sponsors-not-paid/">GitHub Sponsors is still not paying thousands of dollars to open source devs</a></h3>
+      <p>From tadhglewis.dev. 1470 points on Hacker News, 225 comments. Posted by tadhglewis.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c6lym1534vj5o">Should India's bank customers be worried about their money?</a></h3>
-      <p>Global attacks are fuelling customer fears, even as lenders strengthen safeguards.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo">UK must build more data centres to support AI, says ex-PM Blair</a></h3>
+      <p>Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/">AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors</a></h3>
-      <p>From mlq.ai. 396 points on Hacker News, 134 comments. Posted by xnx.</p>
+      <h3><a href="https://api-docs.deepseek.com/zh-cn/updates/">DeepSeek-v4.1-Flash-1214</a></h3>
+      <p>From api-docs.deepseek.com. 1462 points on Hacker News, 660 comments. Posted by dares2573.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cwgkl47djn35o">Ryanair and Jet2 hit by data breach on 575,000 passengers</a></h3>
-      <p>Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their "limited personal data" impacted</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/ckedq7xpxql7o">Meta resolves outage after Instagram, Facebook and WhatsApp go down</a></h3>
+      <p>A Meta spokesperson says it resolved the issues "as quickly as possible" and apologised to users.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/">First steps on a new server</a></h3>
-      <p>From david.alvarezrosa.com. 391 points on Hacker News, 190 comments. Posted by dalvrosa.</p>
+      <h3><a href="https://status.hashicorp.com">HashiCorp HCP Terraform is still down after the weekend</a></h3>
+      <p>From status.hashicorp.com. 403 points on Hacker News, 248 comments. Posted by Atreiden.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo">Jensen Huang was unsure if he had security clearance. How is that possible?</a></h3>
-      <p>The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo">Anthropic boss says 'we don't know how' AI models work</a></h3>
+      <p>"It's a little bit more like growing a plant than it is like designing a bridge," Amodei told the BBC's US news partner CBS.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 14 Dec 2026, 01:05 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 14 Dec 2026, 19:38 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
