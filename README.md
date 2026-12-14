@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797152982" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797210347" alt="Famous quote" width="100%">
 </p>
 
-> Use your smile to change the world but don't let the world change your smile.
+> Judgments prevent us from seeing the good that lies beyond appearances.
 >
-> Unknown
+> Wayne Dyer
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://asteriskmag.com/issues/15/how-diplomats-see-the-world">How Diplomats See the World</a></h3>
-      <p>From asteriskmag.com. 741 points on Hacker News, 183 comments. Posted by jdjxicndkso.</p>
+      <h3><a href="https://news.ycombinator.com/item?id=50872798">Ask HN: What are you optimistic about?</a></h3>
+      <p>I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c6lym1534vj5o">Should India's bank customers be worried about their money?</a></h3>
+      <p>Global attacks are fuelling customer fears, even as lenders strengthen safeguards.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/">AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors</a></h3>
+      <p>From mlq.ai. 396 points on Hacker News, 134 comments. Posted by xnx.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf">The abc conjecture [pdf]</a></h3>
-      <p>From github.com. 553 points on Hacker News, 516 comments. Posted by asdfologist.</p>
+      <h3><a href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/">First steps on a new server</a></h3>
+      <p>From david.alvarezrosa.com. 391 points on Hacker News, 190 comments. Posted by dalvrosa.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -458,21 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://science.caseyhandmer.com/alzheimers/">I found re-used images in Alzheimer's papers</a></h3>
-      <p>From science.caseyhandmer.com. 507 points on Hacker News, 230 comments. Posted by momentmaker.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c3n0lvylpgevo">Harry, Meghan and ex-PMs' passports appear to have been exposed in breach</a></h3>
-      <p>The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of.</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 13 Dec 2026, 09:09 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 14 Dec 2026, 01:05 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
