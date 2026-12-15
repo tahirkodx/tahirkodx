@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797277113" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797348508" alt="Famous quote" width="100%">
 </p>
 
-> The most difficult times for many of us are the ones we give ourselves.
+> Words used to attract the dull of wit are not to be relied on.
 >
-> Pema Chodron
+> Huang Po
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,42 +437,42 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://tadhglewis.dev/github-sponsors-not-paid/">GitHub Sponsors is still not paying thousands of dollars to open source devs</a></h3>
-      <p>From tadhglewis.dev. 1470 points on Hacker News, 225 comments. Posted by tadhglewis.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo">UK must build more data centres to support AI, says ex-PM Blair</a></h3>
-      <p>Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
       <h3><a href="https://api-docs.deepseek.com/zh-cn/updates/">DeepSeek-v4.1-Flash-1214</a></h3>
-      <p>From api-docs.deepseek.com. 1462 points on Hacker News, 660 comments. Posted by dares2573.</p>
+      <p>From api-docs.deepseek.com. 2274 points on Hacker News, 965 comments. Posted by dares2573.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/ckedq7xpxql7o">Meta resolves outage after Instagram, Facebook and WhatsApp go down</a></h3>
-      <p>A Meta spokesperson says it resolved the issues "as quickly as possible" and apologised to users.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo">Tesla's self-driving system approved for whole of EU</a></h3>
+      <p>Tesla says the approval is a "positive step towards UK release" of the technology, but campaigners have raised safety concerns.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://status.hashicorp.com">HashiCorp HCP Terraform is still down after the weekend</a></h3>
-      <p>From status.hashicorp.com. 403 points on Hacker News, 248 comments. Posted by Atreiden.</p>
+      <h3><a href="https://openai.com/index/meet-skydive/">Skydive</a></h3>
+      <p>From openai.com. 1562 points on Hacker News, 1338 comments. Posted by amima.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo">Anthropic boss says 'we don't know how' AI models work</a></h3>
-      <p>"It's a little bit more like growing a plant than it is like designing a bridge," Amodei told the BBC's US news partner CBS.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o">Dangerous AI incident could be weeks away, warns PM</a></h3>
+      <p>Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://arm.jonpalmisc.com/?date=20261214">Permission received from Arm to keep running this site</a></h3>
+      <p>From arm.jonpalmisc.com. 900 points on Hacker News, 102 comments. Posted by tech234a.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/videos/ckx27ze80x2zo">Karan Johar on ending 'Koffee', single parenting and AI</a></h3>
+      <p>The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 14 Dec 2026, 19:38 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 15 Dec 2026, 15:28 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
