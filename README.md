@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797410510" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797449443" alt="Famous quote" width="100%">
 </p>
 
-> It's not whether you get knocked down, its whether you get back up.
+> The past is history. It no longer exists, but you are keeping it alive in your mind through your thoughts.  Let it go. It is not serving you.
 >
-> Vince Lombardi
+> Sonia Ricotti
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,32 +437,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://github.com/lostfnm/hotd0g">Researcher releases iOS zero-day after no response from Apple</a></h3>
-      <p>From github.com. 2122 points on Hacker News, 1068 comments. Posted by edent.</p>
+      <h3><a href="https://www.youtube.com/watch?v=1Lka-hNXP74">Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</a></h3>
+      <p>From youtube.com. 970 points on Hacker News, 307 comments. Posted by zdw.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c804w0xqr0dqo">Australian retail giant Woolworths says hacked websites will be down until next year</a></h3>
-      <p>Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c3pw4glkp202o">US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI</a></h3>
+      <p>They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://blog.comma.ai/openpilot1.0/">OpenPilot 1.0</a></h3>
-      <p>From blog.comma.ai. 823 points on Hacker News, 302 comments. Posted by aghuang.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c6kg7leedxvlo">'Deepfake' among 100 new AI terms developed for BSL users</a></h3>
-      <p>New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://openintelligence.foundation/protect-open-models/">We call upon Congress to protect open source and open-weight A.I.</a></h3>
-      <p>https://web.archive.org/web/20261216004833/https://openintel...</p>
+      <h3><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Gemini Titanium</a></h3>
+      <p>From blog.google. 471 points on Hacker News, 219 comments. Posted by acossta.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -470,9 +458,21 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.</p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">AI attack tools are making margin calls on tech debt</a></h3>
+      <p>From krebsonsecurity.com. 455 points on Hacker News, 268 comments. Posted by notfried.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o">Meta launches changes for teens in US following $18bn settlement</a></h3>
+      <p>Teens will be told to take screen breaks and parents will be able to partly control their feeds.</p>
+    </td>
+  </tr>
 </table>
 
-<sub>Updated 16 Dec 2026, 08:41 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 16 Dec 2026, 19:30 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
