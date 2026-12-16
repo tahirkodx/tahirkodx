@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797348508" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797410510" alt="Famous quote" width="100%">
 </p>
 
-> Words used to attract the dull of wit are not to be relied on.
+> It's not whether you get knocked down, its whether you get back up.
 >
-> Huang Po
+> Vince Lombardi
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,42 +437,42 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://api-docs.deepseek.com/zh-cn/updates/">DeepSeek-v4.1-Flash-1214</a></h3>
-      <p>From api-docs.deepseek.com. 2274 points on Hacker News, 965 comments. Posted by dares2573.</p>
+      <h3><a href="https://github.com/lostfnm/hotd0g">Researcher releases iOS zero-day after no response from Apple</a></h3>
+      <p>From github.com. 2122 points on Hacker News, 1068 comments. Posted by edent.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo">Tesla's self-driving system approved for whole of EU</a></h3>
-      <p>Tesla says the approval is a "positive step towards UK release" of the technology, but campaigners have raised safety concerns.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c804w0xqr0dqo">Australian retail giant Woolworths says hacked websites will be down until next year</a></h3>
+      <p>Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://openai.com/index/meet-skydive/">Skydive</a></h3>
-      <p>From openai.com. 1562 points on Hacker News, 1338 comments. Posted by amima.</p>
+      <h3><a href="https://blog.comma.ai/openpilot1.0/">OpenPilot 1.0</a></h3>
+      <p>From blog.comma.ai. 823 points on Hacker News, 302 comments. Posted by aghuang.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o">Dangerous AI incident could be weeks away, warns PM</a></h3>
-      <p>Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c6kg7leedxvlo">'Deepfake' among 100 new AI terms developed for BSL users</a></h3>
+      <p>New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://arm.jonpalmisc.com/?date=20261214">Permission received from Arm to keep running this site</a></h3>
-      <p>From arm.jonpalmisc.com. 900 points on Hacker News, 102 comments. Posted by tech234a.</p>
+      <h3><a href="https://openintelligence.foundation/protect-open-models/">We call upon Congress to protect open source and open-weight A.I.</a></h3>
+      <p>https://web.archive.org/web/20261216004833/https://openintel...</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/videos/ckx27ze80x2zo">Karan Johar on ending 'Koffee', single parenting and AI</a></h3>
-      <p>The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cm742kd8j9qyo">The key questions US Commerce Secretary Lutnick could face over Nvidia scandal</a></h3>
+      <p>Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 15 Dec 2026, 15:28 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 16 Dec 2026, 08:41 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
