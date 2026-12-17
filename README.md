@@ -416,7 +416,7 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797501918" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797530240" alt="Famous quote" width="100%">
 </p>
 
 > The details are not the details. They make the design.
@@ -438,12 +438,12 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://annas-archive.gl/">The end of Anna's Archive</a></h3>
-      <p>From annas-archive.gl. 3200 points on Hacker News, 760 comments. Posted by jarboot.</p>
+      <p>From annas-archive.gl. 3755 points on Hacker News, 997 comments. Posted by jarboot.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cq98xxl48wy6o">Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks</a></h3>
-      <p>Microsoft President Brad Smith told the BBC that the tech industry is "struggling with cyber-attacks".</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cqe8770kw60go">TikTok fined €1.9bn and told to stop 'addictive features'</a></h3>
+      <p>The social media platform said it strongly disagreed with the decision and would be appealing.</p>
     </td>
   </tr>
   <tr>
@@ -454,25 +454,25 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cm742kd8j9qyo">The key questions US Commerce Secretary Lutnick could face over Nvidia scandal</a></h3>
-      <p>Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c65y110zw4xwo">England's esports team crowned champions of Europe</a></h3>
+      <p>It is the first individual title in six years for Donovan "Tekkz" Hunt, one of the biggest names in gaming.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://www.ownyourphone.org/">Own Your Phone</a></h3>
-      <p>From ownyourphone.org. 1237 points on Hacker News, 329 comments. Posted by todsacerdoti.</p>
+      <p>From ownyourphone.org. 1625 points on Hacker News, 461 comments. Posted by todsacerdoti.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c3pw4glkp202o">US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI</a></h3>
-      <p>They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cmwy599l73edo">A company has been hacked and my data has been stolen, what should I do?</a></h3>
+      <p>As more firms fall victim to data breaches, here's what you can do to protect yourself.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 17 Dec 2026, 10:05 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 17 Dec 2026, 17:57 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
