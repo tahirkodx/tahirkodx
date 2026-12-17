@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797530240" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797545678" alt="Famous quote" width="100%">
 </p>
 
-> The details are not the details. They make the design.
+> Don't think money does everything or you are going to end up doing everything for money.
 >
-> Charles Eames
+> Voltaire
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://annas-archive.gl/">The end of Anna's Archive</a></h3>
-      <p>From annas-archive.gl. 3755 points on Hacker News, 997 comments. Posted by jarboot.</p>
+      <h3><a href="https://www.ownyourphone.org/">Own Your Phone</a></h3>
+      <p>From ownyourphone.org. 1704 points on Hacker News, 491 comments. Posted by todsacerdoti.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o">Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing</a></h3>
+      <p>Lutnick said senators were citing "fake news" while one Republican told him: "You're hurting your country."</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://xkcd.com/3338/">Internet Friends</a></h3>
+      <p>Related: Reflections on xkcd's “Internet Friends”, https://news.ycombinator.com/item?id=50931374</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://news.ycombinator.com/item?id=50927980">Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</a></h3>
-      <p>According to the Canadian Civil Liberties Association, the bill lets the government order any digital serviceyour messaging apps, smart home devices.</p>
+      <h3><a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake">Bill C-22's passage is a generational mistake</a></h3>
+      <p>See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -458,21 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>It is the first individual title in six years for Donovan "Tekkz" Hunt, one of the biggest names in gaming.</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.ownyourphone.org/">Own Your Phone</a></h3>
-      <p>From ownyourphone.org. 1625 points on Hacker News, 461 comments. Posted by todsacerdoti.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cmwy599l73edo">A company has been hacked and my data has been stolen, what should I do?</a></h3>
-      <p>As more firms fall victim to data breaches, here's what you can do to protect yourself.</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 17 Dec 2026, 17:57 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 17 Dec 2026, 22:14 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
