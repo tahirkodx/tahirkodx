@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797545678" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797572194" alt="Famous quote" width="100%">
 </p>
 
-> Don't think money does everything or you are going to end up doing everything for money.
+> The details are not the details. They make the design.
 >
-> Voltaire
+> Charles Eames
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,25 +437,25 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.ownyourphone.org/">Own Your Phone</a></h3>
-      <p>From ownyourphone.org. 1704 points on Hacker News, 491 comments. Posted by todsacerdoti.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o">Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing</a></h3>
-      <p>Lutnick said senators were citing "fake news" while one Republican told him: "You're hurting your country."</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
       <h3><a href="https://xkcd.com/3338/">Internet Friends</a></h3>
       <p>Related: Reflections on xkcd's “Internet Friends”, https://news.ycombinator.com/item?id=50931374</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cqe8770kw60go">TikTok fined €1.9bn and told to stop 'addictive features'</a></h3>
-      <p>The social media platform said it strongly disagreed with the decision and would be appealing.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cq8e00j065nro">Anthropic unveils hundreds of potential biological AI discoveries</a></h3>
+      <p>The tech giant is offering scientists up to $100m in grants to investigate its findings.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://www.ownyourphone.org/">Own Your Phone</a></h3>
+      <p>From ownyourphone.org. 1779 points on Hacker News, 510 comments. Posted by todsacerdoti.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cr15ee24ll50o">Crypto thefts soar past $9bn to new high, researchers say</a></h3>
+      <p>A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.</p>
     </td>
   </tr>
   <tr>
@@ -466,13 +466,13 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c65y110zw4xwo">England's esports team crowned champions of Europe</a></h3>
-      <p>It is the first individual title in six years for Donovan "Tekkz" Hunt, one of the biggest names in gaming.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cm879zv1v791o">'Chaos phase of cyber security is here', how one AI tool is supercharging hacking</a></h3>
+      <p>There has been an explosion in hacking in the last two months, hitting services and big brands alike.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 17 Dec 2026, 22:14 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 18 Dec 2026, 05:36 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
