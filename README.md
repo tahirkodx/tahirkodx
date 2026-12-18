@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797598786" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797623416" alt="Famous quote" width="100%">
 </p>
 
-> Don't let your mind stop you.
+> If you believe you can, you can. If you believe you can't, then, well you can't.
 >
-> Steve Harvey
+> Celestine Chua
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,20 +437,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://xkcd.com/3338/">Internet Friends</a></h3>
-      <p>Related: Reflections on xkcd's “Internet Friends”, https://news.ycombinator.com/item?id=50931374</p>
+      <h3><a href="https://murugappan.com/long-live-annas-archive/">Long Live Anna's Archive</a></h3>
+      <p>From murugappan.com. 973 points on Hacker News, 263 comments. Posted by illo.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo">Meta loses legal challenge against Ofcom's Online Safety Act fines</a></h3>
-      <p>Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cxlyllyzmj93o">007 will return, James Bond game sequel revealed to be in the works</a></h3>
+      <p>The studio's boss Hakan Abrak said the game will be a continuation of First Light in "many ways".</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.ownyourphone.org/">Own Your Phone</a></h3>
-      <p>From ownyourphone.org. 1866 points on Hacker News, 530 comments. Posted by todsacerdoti.</p>
+      <h3><a href="https://meet.hn">The Hacker News community in your city</a></h3>
+      <p>Previously: Show HN: Meet.hn  Meet the Hacker News community in your city, https://news.ycombinator.com/item?id=41539125, Sept 2024 (372 comments)</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,18 +461,18 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake">Bill C-22's passage is a generational mistake</a></h3>
-      <p>See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill.</p>
+      <h3><a href="https://github.com/jonathanmuller/NoModem">NoModem  LTE on a $5 ESP32-S3: no modem chip, no SIM card</a></h3>
+      <p>From github.com. 596 points on Hacker News, 157 comments. Posted by goodburb.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cq8e00j065nro">Anthropic unveils hundreds of potential biological AI discoveries</a></h3>
-      <p>The tech giant is offering scientists up to $100m in grants to investigate its findings.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo">Meta loses legal challenge against Ofcom's Online Safety Act fines</a></h3>
+      <p>Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 18 Dec 2026, 12:59 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 18 Dec 2026, 19:50 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
