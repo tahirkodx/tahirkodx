@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797572194" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797598786" alt="Famous quote" width="100%">
 </p>
 
-> The details are not the details. They make the design.
+> Don't let your mind stop you.
 >
-> Charles Eames
+> Steve Harvey
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -442,20 +442,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cq8e00j065nro">Anthropic unveils hundreds of potential biological AI discoveries</a></h3>
-      <p>The tech giant is offering scientists up to $100m in grants to investigate its findings.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo">Meta loses legal challenge against Ofcom's Online Safety Act fines</a></h3>
+      <p>Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://www.ownyourphone.org/">Own Your Phone</a></h3>
-      <p>From ownyourphone.org. 1779 points on Hacker News, 510 comments. Posted by todsacerdoti.</p>
+      <p>From ownyourphone.org. 1866 points on Hacker News, 530 comments. Posted by todsacerdoti.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cr15ee24ll50o">Crypto thefts soar past $9bn to new high, researchers say</a></h3>
-      <p>A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cm879zv1v791o">We have never seen this many cyber-attacks. This is why they're happening</a></h3>
+      <p>There has been an explosion in hacking in the last two months, hitting services and big brands alike.</p>
     </td>
   </tr>
   <tr>
@@ -466,13 +466,13 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cm879zv1v791o">'Chaos phase of cyber security is here', how one AI tool is supercharging hacking</a></h3>
-      <p>There has been an explosion in hacking in the last two months, hitting services and big brands alike.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cq8e00j065nro">Anthropic unveils hundreds of potential biological AI discoveries</a></h3>
+      <p>The tech giant is offering scientists up to $100m in grants to investigate its findings.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 18 Dec 2026, 05:36 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 18 Dec 2026, 12:59 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
