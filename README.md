@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797623416" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797640834" alt="Famous quote" width="100%">
 </p>
 
-> If you believe you can, you can. If you believe you can't, then, well you can't.
+> The more you are focused on time, past and future, the more you miss the Now, the most precious thing there is.
 >
-> Celestine Chua
+> Eckhart Tolle
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -438,7 +438,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://murugappan.com/long-live-annas-archive/">Long Live Anna's Archive</a></h3>
-      <p>From murugappan.com. 973 points on Hacker News, 263 comments. Posted by illo.</p>
+      <p>From murugappan.com. 1118 points on Hacker News, 303 comments. Posted by illo.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +449,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://meet.hn">The Hacker News community in your city</a></h3>
-      <p>Previously: Show HN: Meet.hn  Meet the Hacker News community in your city, https://news.ycombinator.com/item?id=41539125, Sept 2024 (372 comments)</p>
+      <h3><a href="https://project-elyx.github.io/ATor/">Anna's Archive Torrent Swarm Triage</a></h3>
+      <p>From project-elyx.github.io. 836 points on Hacker News, 266 comments. Posted by rendx.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://github.com/jonathanmuller/NoModem">NoModem  LTE on a $5 ESP32-S3: no modem chip, no SIM card</a></h3>
-      <p>From github.com. 596 points on Hacker News, 157 comments. Posted by goodburb.</p>
+      <h3><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Gemini Helium</a></h3>
+      <p>From blog.google. 591 points on Hacker News, 476 comments. Posted by _hmj.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 18 Dec 2026, 19:50 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 19 Dec 2026, 00:40 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
