@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797672304" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797700288" alt="Famous quote" width="100%">
 </p>
 
-> Focus is a matter of deciding what things you're not going to do.
+> Either write something worth reading or do something worth writing.
 >
-> John Carmack
+> Benjamin Franklin
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -438,7 +438,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://project-elyx.github.io/ATor/">Anna's Archive Torrent Swarm Triage</a></h3>
-      <p>From project-elyx.github.io. 1122 points on Hacker News, 308 comments. Posted by rendx.</p>
+      <p>From project-elyx.github.io. 1376 points on Hacker News, 362 comments. Posted by rendx.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -450,7 +450,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Gemini Helium</a></h3>
-      <p>From blog.google. 684 points on Hacker News, 561 comments. Posted by _hmj.</p>
+      <p>From blog.google. 778 points on Hacker News, 631 comments. Posted by _hmj.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -462,7 +462,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://github.com/anthropics/rattle">Anthropic's Rattle Language</a></h3>
-      <p>From github.com. 652 points on Hacker News, 381 comments. Posted by guybedo.</p>
+      <p>From github.com. 756 points on Hacker News, 418 comments. Posted by guybedo.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 19 Dec 2026, 09:25 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 19 Dec 2026, 17:11 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
