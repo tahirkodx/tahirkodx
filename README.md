@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797700288" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797715726" alt="Famous quote" width="100%">
 </p>
 
-> Either write something worth reading or do something worth writing.
+> The greatest treasures are those invisible to the eye but found by the heart.
 >
-> Benjamin Franklin
+> Judy Garland
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://project-elyx.github.io/ATor/">Anna's Archive Torrent Swarm Triage</a></h3>
-      <p>From project-elyx.github.io. 1376 points on Hacker News, 362 comments. Posted by rendx.</p>
+      <h3><a href="https://twitter.com/mark_k/status/2134189805395120497">Anthropic is becoming one of the greatest threats to scientific freedom</a></h3>
+      <p>https://twitter.com/ylecun/status/2134295429923676256</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +449,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Gemini Helium</a></h3>
-      <p>From blog.google. 778 points on Hacker News, 631 comments. Posted by _hmj.</p>
+      <h3><a href="https://github.com/the-shop/mitnc">MIT + NO CLAUDE License (MITNC-1.0)</a></h3>
+      <p>From github.com. 1351 points on Hacker News, 359 comments. Posted by grej.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://github.com/anthropics/rattle">Anthropic's Rattle Language</a></h3>
-      <p>From github.com. 756 points on Hacker News, 418 comments. Posted by guybedo.</p>
+      <h3><a href="https://news.ycombinator.com/item?id=50962809">Wix refunded my com domain transfer, locked my account, and now claims ownership</a></h3>
+      <p>I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 19 Dec 2026, 17:11 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 19 Dec 2026, 21:28 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
