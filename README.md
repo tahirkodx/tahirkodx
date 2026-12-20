@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797743848" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797770205" alt="Famous quote" width="100%">
 </p>
 
-> You can't tell big dreams to small minded people.
+> Confidence is consistency of thinking about what is possible and how to make it possible.
 >
-> Steve Harvey
+> John Eliot
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -450,7 +450,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://github.com/the-shop/mitnc">MIT + NO CLAUDE License (MITNC-1.0)</a></h3>
-      <p>From github.com. 1778 points on Hacker News, 425 comments. Posted by grej.</p>
+      <p>From github.com. 1965 points on Hacker News, 457 comments. Posted by grej.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 20 Dec 2026, 05:17 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 20 Dec 2026, 12:36 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
