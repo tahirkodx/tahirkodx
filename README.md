@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797850352" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797887380" alt="Famous quote" width="100%">
 </p>
 
-> Being a good example is the best form of service.
+> Time goes from present to past.
 >
-> Sathya Sai Baba
+> Shunryu Suzuki
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,32 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://verne.sh/goodbye-anthropic/">Goodbye, Anthropic</a></h3>
-      <p>From verne.sh. 1408 points on Hacker News, 699 comments. Posted by v_e_r_n_e.</p>
+      <h3><a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/">Unexpected goal drift during use of an internal model</a></h3>
+      <p>https://www.reuters.com/business/openai-halts-ai-experiment-...</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cwm22n3r0575o">Microsoft boss calls out 'ever-increasing tax' created by new AI models</a></h3>
+      <p>Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Opus 5.6 and Sonnet 5.6</a></h3>
+      <p>From anthropic.com. 518 points on Hacker News, 457 comments. Posted by _hmj.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo">China vows measures against US laws to restrict AI chip exports</a></h3>
+      <p>It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://pi.dev/roam">Pi Roam</a></h3>
+      <p>From pi.dev. 508 points on Hacker News, 145 comments. Posted by warthog.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -446,33 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://paul.koeck.dev/writeups/gemini-chat-titles">I got a live feed of everyone's Gemini chat titles</a></h3>
-      <p>From paul.koeck.dev. 784 points on Hacker News, 193 comments. Posted by sdko.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cm0eve81dlxro">I asked an AI bot to make my phone calls. Here's what happened</a></h3>
-      <p>AI bots are making phone calls on behalf of humans in their millions, but there's a warning.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://news.ycombinator.com/item?id=50977627">Ask HN: What are your predictions for 2027?</a></h3>
-      <p>- Use lists instead of long paragraphs., One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cwgklldrp8lko">His stunning exam results sparked suspicions of AI cheating, then he was found dead</a></h3>
-      <p>Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 21 Dec 2026, 10:52 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 21 Dec 2026, 21:09 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
