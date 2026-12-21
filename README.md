@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797813019" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797850352" alt="Famous quote" width="100%">
 </p>
 
-> Attitude, not aptitude, determines altitude.
+> Being a good example is the best form of service.
 >
-> Zig Ziglar
+> Sathya Sai Baba
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://news.ycombinator.com/item?id=50968353">Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</a></h3>
-      <p>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning.</p>
+      <h3><a href="https://verne.sh/goodbye-anthropic/">Goodbye, Anthropic</a></h3>
+      <p>From verne.sh. 1408 points on Hacker News, 699 comments. Posted by v_e_r_n_e.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o">OpenAI shuts down AI model after it created virtual world for 'wedding'</a></h3>
+      <p>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://paul.koeck.dev/writeups/gemini-chat-titles">I got a live feed of everyone's Gemini chat titles</a></h3>
+      <p>From paul.koeck.dev. 784 points on Hacker News, 193 comments. Posted by sdko.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://github.com/LEXUGE/robotic">Block Anthropic traffic from your websites</a></h3>
-      <p>From github.com. 1371 points on Hacker News, 584 comments. Posted by ashbreaker.</p>
+      <h3><a href="https://news.ycombinator.com/item?id=50977627">Ask HN: What are your predictions for 2027?</a></h3>
+      <p>- Use lists instead of long paragraphs., One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -458,21 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg">Cloudflare blocks users who try to avoid being fingerprinted</a></h3>
-      <p>From lemmy.ml. 661 points on Hacker News, 332 comments. Posted by ferfumarma.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cxlyllyzmj93o">007 will return, James Bond game sequel revealed to be in the works</a></h3>
-      <p>The studio's boss Hakan Abrak said the game will be a continuation of First Light in "many ways".</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 21 Dec 2026, 00:30 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 21 Dec 2026, 10:52 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
