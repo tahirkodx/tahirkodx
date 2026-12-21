@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797794642" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797813019" alt="Famous quote" width="100%">
 </p>
 
-> Little by little, one travels far.
+> Attitude, not aptitude, determines altitude.
 >
-> J.R.R. Tolkien
+> Zig Ziglar
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -450,7 +450,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://github.com/LEXUGE/robotic">Block Anthropic traffic from your websites</a></h3>
-      <p>From github.com. 1179 points on Hacker News, 481 comments. Posted by ashbreaker.</p>
+      <p>From github.com. 1371 points on Hacker News, 584 comments. Posted by ashbreaker.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html">It's already too late</a></h3>
-      <p>From geohot.github.io. 527 points on Hacker News, 491 comments. Posted by aghuang.</p>
+      <h3><a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg">Cloudflare blocks users who try to avoid being fingerprinted</a></h3>
+      <p>From lemmy.ml. 661 points on Hacker News, 332 comments. Posted by ferfumarma.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 20 Dec 2026, 19:24 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 21 Dec 2026, 00:30 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
