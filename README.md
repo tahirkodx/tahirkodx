@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797887380" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797907450" alt="Famous quote" width="100%">
 </p>
 
-> Time goes from present to past.
+> A pessimist is one who makes difficulties of his opportunities and an optimist is one who makes opportunities of his difficulties.
 >
-> Shunryu Suzuki
+> Harry S. Truman
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,32 +437,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/">Unexpected goal drift during use of an internal model</a></h3>
-      <p>https://www.reuters.com/business/openai-halts-ai-experiment-...</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cwm22n3r0575o">Microsoft boss calls out 'ever-increasing tax' created by new AI models</a></h3>
-      <p>Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
       <h3><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Opus 5.6 and Sonnet 5.6</a></h3>
-      <p>From anthropic.com. 518 points on Hacker News, 457 comments. Posted by _hmj.</p>
+      <p>System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo">China vows measures against US laws to restrict AI chip exports</a></h3>
-      <p>It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c6y88941pj2vo">US passes bill to ban prediction market bets on death and war</a></h3>
+      <p>Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://pi.dev/roam">Pi Roam</a></h3>
-      <p>From pi.dev. 508 points on Hacker News, 145 comments. Posted by warthog.</p>
+      <h3><a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1">Opus 5.6 can't write a tokenizer</a></h3>
+      <p>From claude.ai. 891 points on Hacker News, 302 comments. Posted by ubutler.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -470,9 +458,21 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.</p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://pi.dev/roam">Pi Roam</a></h3>
+      <p>From pi.dev. 714 points on Hacker News, 209 comments. Posted by warthog.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cwm22n3r0575o">Microsoft boss calls out 'ever-increasing tax' created by new AI models</a></h3>
+      <p>Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.</p>
+    </td>
+  </tr>
 </table>
 
-<sub>Updated 21 Dec 2026, 21:09 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 22 Dec 2026, 02:44 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
