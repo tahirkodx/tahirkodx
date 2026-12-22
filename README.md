@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797907450" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797935347" alt="Famous quote" width="100%">
 </p>
 
-> A pessimist is one who makes difficulties of his opportunities and an optimist is one who makes opportunities of his difficulties.
+> Curiosity is the most powerful thing you own.
 >
-> Harry S. Truman
+> James Cameron
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Opus 5.6 and Sonnet 5.6</a></h3>
-      <p>System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...</p>
+      <h3><a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1">"I can't give you that tokenizer"</a></h3>
+      <p>From claude.ai. 2104 points on Hacker News, 604 comments. Posted by ubutler.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +449,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1">Opus 5.6 can't write a tokenizer</a></h3>
-      <p>From claude.ai. 891 points on Hacker News, 302 comments. Posted by ubutler.</p>
+      <h3><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Opus 5.6 and Sonnet 5.6</a></h3>
+      <p>System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -462,7 +462,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://pi.dev/roam">Pi Roam</a></h3>
-      <p>From pi.dev. 714 points on Hacker News, 209 comments. Posted by warthog.</p>
+      <p>From pi.dev. 832 points on Hacker News, 230 comments. Posted by warthog.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 22 Dec 2026, 02:44 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 22 Dec 2026, 10:29 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
