@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797967638" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797989296" alt="Famous quote" width="100%">
 </p>
 
-> We are all born ignorant, but one must work hard to remain stupid.
+> Never allow someone to be your priority while allowing yourself to be their option.
 >
-> Benjamin Franklin
+> Mark Twain
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1">“I can't give you that tokenizer”</a></h3>
-      <p>From claude.ai. 2764 points on Hacker News, 749 comments. Posted by ubutler.</p>
+      <h3><a href="https://mistral.ai/news/mistral-discovery/">Mistral Discovery: Frontier AI in the hands of scientists</a></h3>
+      <p>From mistral.ai. 1285 points on Hacker News, 260 comments. Posted by notfried.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cw0740mk59ydo">Why TV prices are beating inflation</a></h3>
+      <p>When most things are getting more expensive, televisions have become better value. Why is that?</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt">Starship Caught</a></h3>
+      <p>https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27">Claude won't finish an XSS audit on my own website without “Defense Access”</a></h3>
-      <p>From comentr.com. 1550 points on Hacker News, 469 comments. Posted by hoodied.</p>
+      <h3><a href="https://aurorasilicon.org/">Linux on Apple Silicon M1-M6</a></h3>
+      <p>https://aurorasilicon.org/blog/aurora-beta/</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -458,21 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>The US federal agency is accusing the gaming platform of prioritising revenue over child safety.</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://news.ycombinator.com/item?id=51004044">Ask HN: Any way we could have an additional, non-AI frontpage?</a></h3>
-      <p>Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c6y88941pj2vo">US passes bill to ban prediction market bets on death and war</a></h3>
-      <p>Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 22 Dec 2026, 19:27 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 23 Dec 2026, 01:28 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
