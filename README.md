@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798021550" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798052883" alt="Famous quote" width="100%">
 </p>
 
-> Lying can never save us from another lie.
+> The details are not the details. They make the design.
 >
-> Vaclav Havel
+> Charles Eames
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt">Starship Caught</a></h3>
-      <p>https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16.</p>
+      <h3><a href="https://news.ycombinator.com/item?id=51019938">Tell HN: Claude Is Stopping My Everything</a></h3>
+      <p>Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cq622mjrxxrdo">Anthropic's internal AI agents could cheat safety controls, report says</a></h3>
+      <p>Independent researchers say the vulnerability is theoretical, but if acted on could increase potential future "catastrophic" AI risks.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://news.ycombinator.com/item?id=51016411">Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</a></h3>
+      <p>On December 8, the page said: &gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://mistral.ai/news/mistral-discovery/">Mistral Discovery: Frontier AI in the hands of scientists</a></h3>
-      <p>From mistral.ai. 1503 points on Hacker News, 308 comments. Posted by notfried.</p>
+      <h3><a href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html">Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</a></h3>
+      <p>From notebookcheck.net. 534 points on Hacker News, 158 comments. Posted by cromka.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -458,21 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>When most things are getting more expensive, televisions have become better value. Why is that?</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://news.ycombinator.com/item?id=51008888">Tell HN: Upvote interesting stories on /newest</a></h3>
-      <p>Friendly reminder: You can influence what appears on the HN frontpage. Use the "upvote" triangle button next to any story to boost its points. The.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o">Major Xbox outage resolved after gamers were unable to log in and play games</a></h3>
-      <p>Xbox said it was investigating and "working to get things back to normal as soon as possible".</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 23 Dec 2026, 10:25 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 23 Dec 2026, 19:08 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
