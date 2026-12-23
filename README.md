@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1797989296" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798021550" alt="Famous quote" width="100%">
 </p>
 
-> Never allow someone to be your priority while allowing yourself to be their option.
+> Lying can never save us from another lie.
 >
-> Mark Twain
+> Vaclav Havel
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
+      <h3><a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt">Starship Caught</a></h3>
+      <p>https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cm200p74pq3eo">Why new US chip controls will be all but impossible to enforce</a></h3>
+      <p>Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
       <h3><a href="https://mistral.ai/news/mistral-discovery/">Mistral Discovery: Frontier AI in the hands of scientists</a></h3>
-      <p>From mistral.ai. 1285 points on Hacker News, 260 comments. Posted by notfried.</p>
+      <p>From mistral.ai. 1503 points on Hacker News, 308 comments. Posted by notfried.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt">Starship Caught</a></h3>
-      <p>https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16.</p>
+      <h3><a href="https://news.ycombinator.com/item?id=51008888">Tell HN: Upvote interesting stories on /newest</a></h3>
+      <p>Friendly reminder: You can influence what appears on the HN frontpage. Use the "upvote" triangle button next to any story to boost its points. The.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -458,21 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>Xbox said it was investigating and "working to get things back to normal as soon as possible".</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://aurorasilicon.org/">Linux on Apple Silicon M1-M6</a></h3>
-      <p>https://aurorasilicon.org/blog/aurora-beta/</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo">FTC sues Roblox and its CEO for 'empty promises' over child safety claims</a></h3>
-      <p>The US federal agency is accusing the gaming platform of prioritising revenue over child safety.</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 23 Dec 2026, 01:28 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 23 Dec 2026, 10:25 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
