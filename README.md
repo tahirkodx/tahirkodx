@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798108824" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798138555" alt="Famous quote" width="100%">
 </p>
 
-> To the world you may be one person; but to one person you may be the world.
+> Most people achieved their greatest success one step beyond what looked like their greatest failure.
 >
-> Dr. Seuss
+> Brian Tracy
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -438,19 +438,31 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://eieio.games/shellvetica/">Shellvetica</a></h3>
-      <p>From eieio.games. 1136 points on Hacker News, 153 comments. Posted by samwho.</p>
+      <p>From eieio.games. 1276 points on Hacker News, 163 comments. Posted by samwho.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo">Musk's SpaceX says it restricted Starlink in Ukraine over drone use</a></h3>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cqdrrd642v36o">Sale of Meta smart glasses banned in Netherlands</a></h3>
+      <p>Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">Jensen Huang says Nvidia will now be a frontier AI model company</a></h3>
+      <p>From vectorwire.ai. 882 points on Hacker News, 523 comments. Posted by theanonymousone.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo">Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare</a></h3>
       <p>In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://borischerny.com/ai/2026/12/21/software-singularity.html">We are entering the software singularity</a></h3>
-      <p>From borischerny.com. 726 points on Hacker News, 1045 comments. Posted by carnevalem.</p>
+      <h3><a href="https://www.fermionresearch.com/research/neutrino-2/">Neutrino-2: Frontier 26B Reasoning in 4.8 GB</a></h3>
+      <p>From fermionresearch.com. 644 points on Hacker News, 299 comments. Posted by thrtythreeforty.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -458,21 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>Independent researchers say the vulnerability is theoretical, but if acted on could increase potential future "catastrophic" AI risks.</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart">Moonshot Kimi 3.2 Flash</a></h3>
-      <p>From platform.kimi.ai. 518 points on Hacker News, 180 comments. Posted by ma2kx.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cm200p74pq3eo">Why new US chip controls will be all but impossible to enforce</a></h3>
-      <p>Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 24 Dec 2026, 10:40 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 24 Dec 2026, 18:55 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
