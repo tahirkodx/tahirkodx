@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798076016" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798108824" alt="Famous quote" width="100%">
 </p>
 
-> Life is a question and how we live it is our answer.
+> To the world you may be one person; but to one person you may be the world.
 >
-> Gary Keller
+> Dr. Seuss
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -438,7 +438,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://eieio.games/shellvetica/">Shellvetica</a></h3>
-      <p>From eieio.games. 928 points on Hacker News, 129 comments. Posted by samwho.</p>
+      <p>From eieio.games. 1136 points on Hacker News, 153 comments. Posted by samwho.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +449,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart">Moonshot Kimi 3.2 Flash</a></h3>
-      <p>From platform.kimi.ai. 480 points on Hacker News, 167 comments. Posted by ma2kx.</p>
+      <h3><a href="https://borischerny.com/ai/2026/12/21/software-singularity.html">We are entering the software singularity</a></h3>
+      <p>From borischerny.com. 726 points on Hacker News, 1045 comments. Posted by carnevalem.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://news.ycombinator.com/item?id=51027707">Tell HN: OpenAI is nerfing their models too, even with Daybreak</a></h3>
-      <p>Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd.</p>
+      <h3><a href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart">Moonshot Kimi 3.2 Flash</a></h3>
+      <p>From platform.kimi.ai. 518 points on Hacker News, 180 comments. Posted by ma2kx.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 24 Dec 2026, 01:33 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 24 Dec 2026, 10:40 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
