@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798052883" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798076016" alt="Famous quote" width="100%">
 </p>
 
-> The details are not the details. They make the design.
+> Life is a question and how we live it is our answer.
 >
-> Charles Eames
+> Gary Keller
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://news.ycombinator.com/item?id=51019938">Tell HN: Claude Is Stopping My Everything</a></h3>
-      <p>Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now.</p>
+      <h3><a href="https://eieio.games/shellvetica/">Shellvetica</a></h3>
+      <p>From eieio.games. 928 points on Hacker News, 129 comments. Posted by samwho.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo">Musk's SpaceX says it restricted Starlink in Ukraine over drone use</a></h3>
+      <p>In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart">Moonshot Kimi 3.2 Flash</a></h3>
+      <p>From platform.kimi.ai. 480 points on Hacker News, 167 comments. Posted by ma2kx.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://news.ycombinator.com/item?id=51016411">Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</a></h3>
-      <p>On December 8, the page said: &gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that.</p>
+      <h3><a href="https://news.ycombinator.com/item?id=51027707">Tell HN: OpenAI is nerfing their models too, even with Daybreak</a></h3>
+      <p>Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -458,21 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html">Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</a></h3>
-      <p>From notebookcheck.net. 534 points on Hacker News, 158 comments. Posted by cromka.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cw0740mk59ydo">Why TV prices are beating inflation</a></h3>
-      <p>When most things are getting more expensive, televisions have become better value. Why is that?</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 23 Dec 2026, 19:08 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 24 Dec 2026, 01:33 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
