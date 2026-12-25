@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798195665" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798224590" alt="Famous quote" width="100%">
 </p>
 
-> Happiness is when what you think, what you say, and what you do are in harmony.
+> Bloom where you are planted!
 >
-> Mahatma Gandhi
+> Mary Engelbreit
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -438,7 +438,19 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">Open-source AI backers are organizing for a Washington fight</a></h3>
-      <p>From semafor.com. 1597 points on Hacker News, 553 comments. Posted by jorispeeters.</p>
+      <p>From semafor.com. 1864 points on Hacker News, 654 comments. Posted by jorispeeters.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c9x22ny8pjpno">China warns of global economic chaos over US chip law</a></h3>
+      <p>Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://twitter.com/wufang40615703/status/2136311263143874671">Opus had silently removed full protein sequences from our mutation SFT data</a></h3>
+      <p>From twitter.com. 1311 points on Hacker News, 392 comments. Posted by pr337h4m.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://eieio.games/shellvetica/">Shellvetica</a></h3>
-      <p>From eieio.games. 1391 points on Hacker News, 166 comments. Posted by samwho.</p>
+      <h3><a href="https://www.openwall.com/lists/oss-security/2026/12/24/12">Backdoor in upstream anacron since Dec 2025</a></h3>
+      <p>From openwall.com. 690 points on Hacker News, 263 comments. Posted by amlweems.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -458,21 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://news.ycombinator.com/item?id=51039205">Tell HN: Merry Christmas</a></h3>
-      <p>Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cq622mjrxxrdo">Anthropic's internal AI agents could cheat safety controls, report says</a></h3>
-      <p>Independent researchers say the vulnerability is theoretical, but if acted on could increase potential future "catastrophic" AI risks.</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 25 Dec 2026, 10:47 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 25 Dec 2026, 18:49 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
