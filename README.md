@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798138555" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798161995" alt="Famous quote" width="100%">
 </p>
 
-> Most people achieved their greatest success one step beyond what looked like their greatest failure.
+> Focus on how far you have come in life rather than looking at the accomplishments of others.
 >
-> Brian Tracy
+> Lolly Daskal
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -438,7 +438,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://eieio.games/shellvetica/">Shellvetica</a></h3>
-      <p>From eieio.games. 1276 points on Hacker News, 163 comments. Posted by samwho.</p>
+      <p>From eieio.games. 1340 points on Hacker News, 164 comments. Posted by samwho.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -450,7 +450,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">Jensen Huang says Nvidia will now be a frontier AI model company</a></h3>
-      <p>From vectorwire.ai. 882 points on Hacker News, 523 comments. Posted by theanonymousone.</p>
+      <p>From vectorwire.ai. 1078 points on Hacker News, 654 comments. Posted by theanonymousone.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.fermionresearch.com/research/neutrino-2/">Neutrino-2: Frontier 26B Reasoning in 4.8 GB</a></h3>
-      <p>From fermionresearch.com. 644 points on Hacker News, 299 comments. Posted by thrtythreeforty.</p>
+      <h3><a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">Open-source AI backers are organizing for a Washington fight</a></h3>
+      <p>From semafor.com. 965 points on Hacker News, 355 comments. Posted by jorispeeters.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 24 Dec 2026, 18:55 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 25 Dec 2026, 01:26 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
