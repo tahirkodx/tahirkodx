@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798161995" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798195665" alt="Famous quote" width="100%">
 </p>
 
-> Focus on how far you have come in life rather than looking at the accomplishments of others.
+> Happiness is when what you think, what you say, and what you do are in harmony.
 >
-> Lolly Daskal
+> Mahatma Gandhi
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://eieio.games/shellvetica/">Shellvetica</a></h3>
-      <p>From eieio.games. 1340 points on Hacker News, 164 comments. Posted by samwho.</p>
+      <h3><a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">Open-source AI backers are organizing for a Washington fight</a></h3>
+      <p>From semafor.com. 1597 points on Hacker News, 553 comments. Posted by jorispeeters.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +449,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">Jensen Huang says Nvidia will now be a frontier AI model company</a></h3>
-      <p>From vectorwire.ai. 1078 points on Hacker News, 654 comments. Posted by theanonymousone.</p>
+      <h3><a href="https://eieio.games/shellvetica/">Shellvetica</a></h3>
+      <p>From eieio.games. 1391 points on Hacker News, 166 comments. Posted by samwho.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">Open-source AI backers are organizing for a Washington fight</a></h3>
-      <p>From semafor.com. 965 points on Hacker News, 355 comments. Posted by jorispeeters.</p>
+      <h3><a href="https://news.ycombinator.com/item?id=51039205">Tell HN: Merry Christmas</a></h3>
+      <p>Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 25 Dec 2026, 01:26 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 25 Dec 2026, 10:47 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
