@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798307054" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798322553" alt="Famous quote" width="100%">
 </p>
 
-> Nothing is easier than fault finding.
+> If someone betrays you once, it's their fault; if they betray you twice, it's your fault.
 >
-> Og Mandino
+> Eleanor Roosevelt
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://freenet.org/about/news/freenet-1-0/">Freenet 1.0</a></h3>
-      <p>From freenet.org. 1331 points on Hacker News, 487 comments. Posted by theanonymousone.</p>
+      <h3><a href="https://news.ycombinator.com/item?id=51061881">Tell HN: Everyone is building something and no one is using anything</a></h3>
+      <p>We have a serious supply and demand problem in software right now. There are thousands of amazing non "fire and forget slop" projects being released.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +449,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era">End of an Era</a></h3>
-      <p>From highcaffeinecontent.com. 826 points on Hacker News, 694 comments. Posted by czottmann.</p>
+      <h3><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Frontier AI arrives in laptop-sized open models approximately 11 months later</a></h3>
+      <p>From epoch.ai. 597 points on Hacker News, 242 comments. Posted by ksec.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://grugbrain.dev/">The Grug Brained Developer (2022)</a></h3>
-      <p>From grugbrain.dev. 723 points on Hacker News, 222 comments. Posted by tosh.</p>
+      <h3><a href="https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/">If using Opus 5.6, check your projects and skills with a different provider</a></h3>
+      <p>From reddit.com. 445 points on Hacker News, 216 comments. Posted by Betelbuddy.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 26 Dec 2026, 17:44 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 26 Dec 2026, 22:02 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
