@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798224590" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798247991" alt="Famous quote" width="100%">
 </p>
 
-> Bloom where you are planted!
+> Don't Let Yesterday Take Up Too Much Of Today.
 >
-> Mary Engelbreit
+> Will Rogers
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">Open-source AI backers are organizing for a Washington fight</a></h3>
-      <p>From semafor.com. 1864 points on Hacker News, 654 comments. Posted by jorispeeters.</p>
+      <h3><a href="https://freenet.org/about/news/freenet-1-0/">Freenet 1.0</a></h3>
+      <p>From freenet.org. 704 points on Hacker News, 235 comments. Posted by theanonymousone.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c3rrr5gdreveo">German voice actors who fear being dubbed out of existence by AI</a></h3>
+      <p>Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://grugbrain.dev/">The Grug Brained Developer (2022)</a></h3>
+      <p>From grugbrain.dev. 574 points on Hacker News, 188 comments. Posted by tosh.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://twitter.com/wufang40615703/status/2136311263143874671">Opus had silently removed full protein sequences from our mutation SFT data</a></h3>
-      <p>From twitter.com. 1311 points on Hacker News, 392 comments. Posted by pr337h4m.</p>
+      <h3><a href="https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793">Found a backdoor on my NixOS laptop</a></h3>
+      <p>From discourse.nixos.org. 512 points on Hacker News, 396 comments. Posted by aendruk.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -458,21 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.openwall.com/lists/oss-security/2026/12/24/12">Backdoor in upstream anacron since Dec 2025</a></h3>
-      <p>From openwall.com. 690 points on Hacker News, 263 comments. Posted by amlweems.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo">Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare</a></h3>
-      <p>In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 25 Dec 2026, 18:49 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 26 Dec 2026, 01:19 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
