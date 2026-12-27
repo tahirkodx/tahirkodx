@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798351149" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798378647" alt="Famous quote" width="100%">
 </p>
 
-> Every saint has a past, and every sinner has a future.
+> If you're afraid, don't do it,, if you're doing it, don't be afraid!
 >
-> Oscar Wilde
+> Genghis Khan
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://news.ycombinator.com/item?id=51061881">Tell HN: Everyone is building something and no one is using anything</a></h3>
-      <p>We have a serious supply and demand problem in software right now. There are thousands of amazing non "fire and forget slop" projects being released.</p>
+      <h3><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Frontier AI arrives in laptop-sized open models approximately 11 months later</a></h3>
+      <p>From epoch.ai. 1093 points on Hacker News, 428 comments. Posted by ksec.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +449,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Frontier AI arrives in laptop-sized open models approximately 11 months later</a></h3>
-      <p>From epoch.ai. 915 points on Hacker News, 371 comments. Posted by ksec.</p>
+      <h3><a href="https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology">The bitter lesson of biology: Compute doesn’t always win</a></h3>
+      <p>From aaronfeller.substack.com. 422 points on Hacker News, 426 comments. Posted by JohnHammersley.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology">The bitter lesson of biology: Compute doesn’t always win</a></h3>
-      <p>From aaronfeller.substack.com. 337 points on Hacker News, 357 comments. Posted by JohnHammersley.</p>
+      <h3><a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/">Filling arbitrary shapes with non-overlapping procedural floral patterns</a></h3>
+      <p>From media.mit.edu. 402 points on Hacker News, 30 comments. Posted by ndr.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 27 Dec 2026, 05:59 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 27 Dec 2026, 13:37 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
