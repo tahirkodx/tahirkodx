@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798322553" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798351149" alt="Famous quote" width="100%">
 </p>
 
-> If someone betrays you once, it's their fault; if they betray you twice, it's your fault.
+> Every saint has a past, and every sinner has a future.
 >
-> Eleanor Roosevelt
+> Oscar Wilde
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -450,7 +450,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Frontier AI arrives in laptop-sized open models approximately 11 months later</a></h3>
-      <p>From epoch.ai. 597 points on Hacker News, 242 comments. Posted by ksec.</p>
+      <p>From epoch.ai. 915 points on Hacker News, 371 comments. Posted by ksec.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/">If using Opus 5.6, check your projects and skills with a different provider</a></h3>
-      <p>From reddit.com. 445 points on Hacker News, 216 comments. Posted by Betelbuddy.</p>
+      <h3><a href="https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology">The bitter lesson of biology: Compute doesn’t always win</a></h3>
+      <p>From aaronfeller.substack.com. 337 points on Hacker News, 357 comments. Posted by JohnHammersley.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 26 Dec 2026, 22:02 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 27 Dec 2026, 05:59 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
