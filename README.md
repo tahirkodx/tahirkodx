@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798401140" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798420852" alt="Famous quote" width="100%">
 </p>
 
-> What kills the creative force is not age or lack of talent, but our own spirit, our own attitude.
+> It is better to light a single candle than to curse the darkness.
 >
-> Robert Greene
+> Eleanor Roosevelt
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
+      <h3><a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">Pulling up the ladder, locking down the future</a></h3>
+      <p>From joshstrange.com. 1003 points on Hacker News, 463 comments. Posted by joshstrange.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cj93rx4wy4dro">Indian courts have more than 50 million pending cases, can AI help?</a></h3>
+      <p>Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
       <h3><a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/">Filling arbitrary shapes with non-overlapping procedural floral patterns</a></h3>
-      <p>From media.mit.edu. 527 points on Hacker News, 44 comments. Posted by ndr.</p>
+      <p>From media.mit.edu. 592 points on Hacker News, 46 comments. Posted by ndr.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -450,7 +462,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://eprint.iacr.org/2026/3595">New Collision Attacks on SHA-512</a></h3>
-      <p>From eprint.iacr.org. 434 points on Hacker News, 145 comments. Posted by quantumauditlab.</p>
+      <p>From eprint.iacr.org. 546 points on Hacker News, 169 comments. Posted by quantumauditlab.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -458,21 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.nippon.com/en/articles/-/58275">Japan's word of the year is 'gyurareru', a term for losing your job to AI</a></h3>
-      <p>From nippon.com. 427 points on Hacker News, 226 comments. Posted by DeepLogin.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cqdrrd642v36o">Sale of Meta smart glasses banned in Netherlands</a></h3>
-      <p>Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 27 Dec 2026, 19:52 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 28 Dec 2026, 01:20 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
