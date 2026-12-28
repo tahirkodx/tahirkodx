@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798420852" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798458730" alt="Famous quote" width="100%">
 </p>
 
-> It is better to light a single candle than to curse the darkness.
+> The happiness of your life depends upon the quality of your thoughts; therefore guard accordingly.
 >
-> Eleanor Roosevelt
+> Marcus Aurelius
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
+      <h3><a href="https://twitter.com/addyosmani/status/2137276318526148657">Anthropic engineer confirms putting a trojan in Claude Desktop</a></h3>
+      <p>From twitter.com. 1616 points on Hacker News, 455 comments. Posted by stefan_.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c6wyy9080x2mo">Singapore becomes first country to charge Megaspeed in Nvidia chip scandal</a></h3>
+      <p>The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
       <h3><a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">Pulling up the ladder, locking down the future</a></h3>
-      <p>From joshstrange.com. 1003 points on Hacker News, 463 comments. Posted by joshstrange.</p>
+      <p>From joshstrange.com. 1522 points on Hacker News, 631 comments. Posted by joshstrange.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/">Filling arbitrary shapes with non-overlapping procedural floral patterns</a></h3>
-      <p>From media.mit.edu. 592 points on Hacker News, 46 comments. Posted by ndr.</p>
+      <h3><a href="https://news.ycombinator.com/item?id=51083345">I'm Exhausted</a></h3>
+      <p>I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -458,21 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://eprint.iacr.org/2026/3595">New Collision Attacks on SHA-512</a></h3>
-      <p>From eprint.iacr.org. 546 points on Hacker News, 169 comments. Posted by quantumauditlab.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c9x22ny8pjpno">China warns of global economic chaos over US chip law</a></h3>
-      <p>Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 28 Dec 2026, 01:20 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 28 Dec 2026, 11:52 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
