@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798497725" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798529021" alt="Famous quote" width="100%">
 </p>
 
-> Not everything that weighs you down is yours to carry.
+> No amount of regretting can change the past, and no amount of worrying can change the future.
 >
-> Unknown
+> Roy T. Bennett
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,25 +437,13 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://twitter.com/addyosmani/status/2137276318526148657">Anthropic engineer confirms putting a trojan in Claude Desktop</a></h3>
-      <p>From twitter.com. 2759 points on Hacker News, 737 comments. Posted by stefan_.</p>
+      <h3><a href="https://de-claude.net/">Time to DeClaude</a></h3>
+      <p>From de-claude.net. 1573 points on Hacker News, 347 comments. Posted by hdjY28.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c6wyy9080x2mo">Singapore becomes first country to charge Megaspeed in Nvidia chip scandal</a></h3>
-      <p>The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://twitter.com/centendwiz/status/2137249654743941211">Anthropic is stealing researchers' work and banning their accounts?</a></h3>
-      <p>From twitter.com. 1667 points on Hacker News, 505 comments. Posted by helsinkiandrew.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cj93rx4wy4dro">Indian courts have more than 50 million pending cases, can AI help?</a></h3>
-      <p>Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cm8e00xw37lno">VR glasses, new Xbox and 116-inch TVs, five gadgets to look out for in 2027</a></h3>
+      <p>Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.</p>
     </td>
   </tr>
   <tr>
@@ -466,13 +454,25 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c3rrr5gdreveo">German voice actors who fear being dubbed out of existence by AI</a></h3>
-      <p>Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c6wyy9080x2mo">Singapore becomes first country to charge Megaspeed in Nvidia chip scandal</a></h3>
+      <p>The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://github.com/LayoutXML/Umber-Finch-check">Check if Claude Desktop's hidden device check ran on your computer</a></h3>
+      <p>From github.com. 891 points on Hacker News, 307 comments. Posted by prototo3.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cj93rx4wy4dro">Indian courts have more than 50 million pending cases, can AI help?</a></h3>
+      <p>Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 28 Dec 2026, 22:42 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 29 Dec 2026, 07:23 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
