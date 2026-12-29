@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798529021" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798565033" alt="Famous quote" width="100%">
 </p>
 
-> No amount of regretting can change the past, and no amount of worrying can change the future.
+> Man's character is his fate.
 >
-> Roy T. Bennett
+> Heraclitus
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -438,7 +438,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://de-claude.net/">Time to DeClaude</a></h3>
-      <p>From de-claude.net. 1573 points on Hacker News, 347 comments. Posted by hdjY28.</p>
+      <p>From de-claude.net. 1981 points on Hacker News, 490 comments. Posted by hdjY28.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +449,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1">US launches airstrikes on Cuba</a></h3>
-      <p>https://www.reuters.com/live/live-trump-says-us-has-launched... https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike.</p>
+      <h3><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Removing a fraud prevention test from Claude</a></h3>
+      <p>From support.claude.com. 1013 points on Hacker News, 705 comments. Posted by matthieu_bl.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://github.com/LayoutXML/Umber-Finch-check">Check if Claude Desktop's hidden device check ran on your computer</a></h3>
-      <p>From github.com. 891 points on Hacker News, 307 comments. Posted by prototo3.</p>
+      <h3><a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer">The Mind of a DeepSeek Engineer</a></h3>
+      <p>From fredgao.com. 832 points on Hacker News, 398 comments. Posted by airhangerf15.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 29 Dec 2026, 07:23 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 29 Dec 2026, 17:23 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
