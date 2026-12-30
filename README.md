@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798613331" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798650500" alt="Famous quote" width="100%">
 </p>
 
-> Believe you can and you will be halfway there.
+> Friendship takes time and energy if it's going to work.
 >
-> Lolly Daskal
+> Betty White
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -442,37 +442,37 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo">Google says cutting-edge AI code stolen in Christmas hack</a></h3>
-      <p>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo">Snapchat owner agrees to pay up to $500m in US child safety settlement</a></h3>
+      <p>The firm said it would introduce features such as daily screen-time limits to teens in some US states.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://wakefield.co/research/glibc-local-privilege-escalation">A 26-year-old glibc bug that gives you root without a password</a></h3>
-      <p>From wakefield.co. 975 points on Hacker News, 399 comments. Posted by MrFinch.</p>
+      <p>From wakefield.co. 1326 points on Hacker News, 584 comments. Posted by MrFinch.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cm8e00xw37lno">VR glasses, new Xbox and 116-inch TVs, five gadgets to look out for in 2027</a></h3>
-      <p>Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/c6877pgrel7jo">Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio</a></h3>
+      <p>Alexandr Wang apologised for his language and said his comments had been taken "out of context".</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://380kv.eu/">Europe's Electricity, Live</a></h3>
-      <p>From 380kv.eu. 659 points on Hacker News, 275 comments. Posted by plurby.</p>
+      <h3><a href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072">Claude Opus 5.6 silently sabotaged project over its own ethical judgments</a></h3>
+      <p>From twitter.com. 1107 points on Hacker News, 483 comments. Posted by fireflysentinel.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c6wyy9080x2mo">Singapore becomes first country to charge Megaspeed in Nvidia chip scandal</a></h3>
-      <p>The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo">Google says cutting-edge AI code stolen in Christmas hack</a></h3>
+      <p>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 30 Dec 2026, 06:48 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 30 Dec 2026, 17:08 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
