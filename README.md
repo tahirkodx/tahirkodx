@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798650500" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798674362" alt="Famous quote" width="100%">
 </p>
 
-> Friendship takes time and energy if it's going to work.
+> Don't cry because it's over. Smile because it happened.
 >
-> Betty White
+> Dr. Seuss
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Unauthorized exfiltration from a testing environment</a></h3>
-      <p>https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke...</p>
+      <h3><a href="https://news.ycombinator.com/item?id=51090202">Ask HN: Is requiring Full Disk Access for a coding test normal now?</a></h3>
+      <p>I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS. Before you can even see a.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +449,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://wakefield.co/research/glibc-local-privilege-escalation">A 26-year-old glibc bug that gives you root without a password</a></h3>
-      <p>From wakefield.co. 1326 points on Hacker News, 584 comments. Posted by MrFinch.</p>
+      <h3><a href="https://ladybird.org/posts/windows-alpha/">Ladybird is now available for Windows</a></h3>
+      <p>From ladybird.org. 828 points on Hacker News, 416 comments. Posted by frabjoused.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072">Claude Opus 5.6 silently sabotaged project over its own ethical judgments</a></h3>
-      <p>From twitter.com. 1107 points on Hacker News, 483 comments. Posted by fireflysentinel.</p>
+      <h3><a href="https://www.jonathanlhuang.com/llms/">How LLMs work, an intuitive and visual guide</a></h3>
+      <p>From jonathanlhuang.com. 643 points on Hacker News, 134 comments. Posted by jonathanhuang.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 30 Dec 2026, 17:08 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 30 Dec 2026, 23:46 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
