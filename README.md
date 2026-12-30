@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798587966" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798613331" alt="Famous quote" width="100%">
 </p>
 
-> There are two primary choices in life: to accept conditions as they exist, or accept the responsibility for changing them.
+> Believe you can and you will be halfway there.
 >
-> Denis Waitley
+> Lolly Daskal
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -442,6 +442,18 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo">Google says cutting-edge AI code stolen in Christmas hack</a></h3>
+      <p>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Hacker News</strong></p>
+      <h3><a href="https://wakefield.co/research/glibc-local-privilege-escalation">A 26-year-old glibc bug that gives you root without a password</a></h3>
+      <p>From wakefield.co. 975 points on Hacker News, 399 comments. Posted by MrFinch.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BBC Technology</strong></p>
       <h3><a href="https://www.bbc.co.uk/news/articles/cm8e00xw37lno">VR glasses, new Xbox and 116-inch TVs, five gadgets to look out for in 2027</a></h3>
       <p>Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.</p>
     </td>
@@ -449,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://wakefield.co/research/glibc-local-privilege-escalation">A 26-year-old glibc bug that gives you root without a password</a></h3>
-      <p>From wakefield.co. 538 points on Hacker News, 193 comments. Posted by MrFinch.</p>
+      <h3><a href="https://380kv.eu/">Europe's Electricity, Live</a></h3>
+      <p>From 380kv.eu. 659 points on Hacker News, 275 comments. Posted by plurby.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -458,21 +470,9 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
       <p>The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Hacker News</strong></p>
-      <h3><a href="https://380kv.eu/">Europe's Electricity, Live</a></h3>
-      <p>From 380kv.eu. 530 points on Hacker News, 221 comments. Posted by plurby.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cj93rx4wy4dro">Indian courts have more than 50 million pending cases, can AI help?</a></h3>
-      <p>Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?</p>
-    </td>
-  </tr>
 </table>
 
-<sub>Updated 29 Dec 2026, 23:46 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 30 Dec 2026, 06:48 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
