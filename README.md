@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798737628" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798760596" alt="Famous quote" width="100%">
 </p>
 
-> Freedom from desire leads to inner peace.
+> There is nothing more frightful than ignorance in action.
 >
-> Lao Tzu
+> Johann Wolfgang von Goethe
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">Claude Sift Beacon Evidence</a></h3>
-      <p>From github.com. 1105 points on Hacker News, 396 comments. Posted by jacquesm.</p>
+      <h3><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">ChatGPT Desktop uploads local code with training and analytics off</a></h3>
+      <p>https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +449,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://github.com/xraymemory/shrooms.md">Shrooms.md  recreational drugs for your agent</a></h3>
-      <p>From github.com. 676 points on Hacker News, 185 comments. Posted by idempotent_.</p>
+      <h3><a href="https://news.ycombinator.com/item?id=51130763">Tell HN: Happy New Year</a></h3>
+      <p>from sympy import nextprime print(nextprime(2017))</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://csrc.nist.gov/projects/crypto-transitions">Cryptographic Algorithm Transitions</a></h3>
-      <p>https://www.reuters.com/business/finance/after-weeks-specula...</p>
+      <h3><a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">Claude Sift Beacon Evidence</a></h3>
+      <p>https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 31 Dec 2026, 17:20 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 31 Dec 2026, 23:43 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
