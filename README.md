@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798699759" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798737628" alt="Famous quote" width="100%">
 </p>
 
-> If you do the work you get rewarded. There are no shortcuts in life.
+> Freedom from desire leads to inner peace.
 >
-> Michael Jordan
+> Lao Tzu
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://news.ycombinator.com/item?id=51090202">Ask HN: Is requiring Full Disk Access for a coding test normal now?</a></h3>
-      <p>I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS. Before you can even see a.</p>
+      <h3><a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">Claude Sift Beacon Evidence</a></h3>
+      <p>From github.com. 1105 points on Hacker News, 396 comments. Posted by jacquesm.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,20 +449,20 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://ladybird.org/posts/windows-alpha/">Ladybird is now available for Windows</a></h3>
-      <p>From ladybird.org. 1061 points on Hacker News, 490 comments. Posted by frabjoused.</p>
+      <h3><a href="https://github.com/xraymemory/shrooms.md">Shrooms.md  recreational drugs for your agent</a></h3>
+      <p>From github.com. 676 points on Hacker News, 185 comments. Posted by idempotent_.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cm933gg8dwl2o">Australian supermarket giant Woolworths says cyber-attack cost it $647m</a></h3>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cm933gg8dwl2o">Woolworths says cyber-attack cost the Australian supermarket giant $647m</a></h3>
       <p>The retailer shut down its website earlier this month after hackers gained access to its systems.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://www.jonathanlhuang.com/llms/">How LLMs work, an intuitive and visual guide</a></h3>
-      <p>From jonathanlhuang.com. 915 points on Hacker News, 194 comments. Posted by jonathanhuang.</p>
+      <h3><a href="https://csrc.nist.gov/projects/crypto-transitions">Cryptographic Algorithm Transitions</a></h3>
+      <p>https://www.reuters.com/business/finance/after-weeks-specula...</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 31 Dec 2026, 06:49 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 31 Dec 2026, 17:20 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
