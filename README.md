@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798674362" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798699759" alt="Famous quote" width="100%">
 </p>
 
-> Don't cry because it's over. Smile because it happened.
+> If you do the work you get rewarded. There are no shortcuts in life.
 >
-> Dr. Seuss
+> Michael Jordan
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -442,37 +442,37 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo">Snapchat owner agrees to pay up to $500m in US child safety settlement</a></h3>
-      <p>The firm said it would introduce features such as daily screen-time limits to teens in some US states.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cr622xg3x9z9o">Trump signs legislation to ban Chinese cars from US market</a></h3>
+      <p>The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://ladybird.org/posts/windows-alpha/">Ladybird is now available for Windows</a></h3>
-      <p>From ladybird.org. 828 points on Hacker News, 416 comments. Posted by frabjoused.</p>
+      <p>From ladybird.org. 1061 points on Hacker News, 490 comments. Posted by frabjoused.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/c6877pgrel7jo">Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio</a></h3>
-      <p>Alexandr Wang apologised for his language and said his comments had been taken "out of context".</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cm933gg8dwl2o">Australian supermarket giant Woolworths says cyber-attack cost it $647m</a></h3>
+      <p>The retailer shut down its website earlier this month after hackers gained access to its systems.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://www.jonathanlhuang.com/llms/">How LLMs work, an intuitive and visual guide</a></h3>
-      <p>From jonathanlhuang.com. 643 points on Hacker News, 134 comments. Posted by jonathanhuang.</p>
+      <p>From jonathanlhuang.com. 915 points on Hacker News, 194 comments. Posted by jonathanhuang.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
-      <h3><a href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo">Google says cutting-edge AI code stolen in Christmas hack</a></h3>
-      <p>The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.</p>
+      <h3><a href="https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo">Snapchat owner agrees to pay up to $500m in US child safety settlement</a></h3>
+      <p>The firm said it would introduce features such as daily screen-time limits to teens in some US states.</p>
     </td>
   </tr>
 </table>
 
-<sub>Updated 30 Dec 2026, 23:46 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 31 Dec 2026, 06:49 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
