@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798787677" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798824944" alt="Famous quote" width="100%">
 </p>
 
-> He who laughs at himself never runs out of things to laugh at.
+> Leadership is solving problems
 >
-> Epictetus
+> Colin Powell
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -437,8 +437,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://spacexsi.com/news/grok-5">Grok 5</a></h3>
-      <p>From spacexsi.com. 901 points on Hacker News, 642 comments. Posted by jdoliner.</p>
+      <h3><a href="https://river.ai/river-1-base">River-1-Base: 2.66T-parameter open-weight model</a></h3>
+      <p>https://x.com/river_ai_inc/status/2138699338805301254</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -449,8 +449,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">Claude Sift Beacon Evidence</a></h3>
-      <p>https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked.</p>
+      <h3><a href="https://github.com/openai/codex/issues/71902">Codex Desktop sends raw Git diffs to analytics with analytics disabled</a></h3>
+      <p>From github.com. 953 points on Hacker News, 239 comments. Posted by aiunpacks.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://river.ai/river-1-base">River-1-Base: 2.66T-parameter open-weight model</a></h3>
-      <p>https://x.com/river_ai_inc/status/2138699338805301254</p>
+      <h3><a href="https://thelastshelf.org/">The Last Shelf  A Project to Decentralize Anna's Archive</a></h3>
+      <p>From thelastshelf.org. 923 points on Hacker News, 204 comments. Posted by rzk.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 01 Jan 2027, 07:14 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 01 Jan 2027, 17:35 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
