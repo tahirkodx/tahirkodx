@@ -416,12 +416,12 @@ Famous lines from the web. The card and the line both rotate. GitHub Actions rew
 
 <!--FEED:QUOTE:START-->
 <p align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798872325" alt="Famous quote" width="100%">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&quoteCategory=general&refresh=1798907111" alt="Famous quote" width="100%">
 </p>
 
-> If you want to achieve anything in this world, you have to get used to the idea that not everyone will like you.
+> Life must be a constant education; one must learn everything, from speaking to dying.
 >
-> Simon Sinek
+> Gustave Flaubert
 
 <sub>Card via github-readme-quotes. Line via ZenQuotes. Both refresh on a schedule.</sub>
 <!--FEED:QUOTE:END-->
@@ -450,7 +450,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
       <h3><a href="https://microsoft.github.io/TRELLIS.3/">TRELLIS.3</a></h3>
-      <p>From microsoft.github.io. 765 points on Hacker News, 246 comments. Posted by lasajar.</p>
+      <p>From microsoft.github.io. 856 points on Hacker News, 269 comments. Posted by lasajar.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -461,8 +461,8 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   <tr>
     <td width="50%" valign="top">
       <p><strong>Hacker News</strong></p>
-      <h3><a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/">What if the bottleneck is software demand, not supply?</a></h3>
-      <p>From codemanship.wordpress.com. 558 points on Hacker News, 496 comments. Posted by lokicik.</p>
+      <h3><a href="https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html">Stewart Brand has died</a></h3>
+      <p>https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BBC Technology</strong></p>
@@ -472,7 +472,7 @@ Hacker News and BBC Technology. Headline, title, and a short dek. Rewritten auto
   </tr>
 </table>
 
-<sub>Updated 02 Jan 2027, 06:45 UTC. Hacker News front page + BBC Technology RSS.</sub>
+<sub>Updated 02 Jan 2027, 16:25 UTC. Hacker News front page + BBC Technology RSS.</sub>
 <!--FEED:NEWS:END-->
 
 ---
